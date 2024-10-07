@@ -34,7 +34,7 @@ play \sounds\physics\metal\playertags_pickup_deny.vsnd_c
 
 
 
-//all CS2 sounds
+//all sounds
 play \sounds\ambient\ambience\rainscapes\thunder_close01.vsnd_c
 play \sounds\ambient\ambience\rainscapes\thunder_close02.vsnd_c
 play \sounds\ambient\ambience\rainscapes\thunder_close03.vsnd_c
@@ -8879,4 +8879,4 @@ play \sounds\vo\agents\jungle_male_epic\afm2_omw_to_plant_a_01.vsnd_c
 play \sounds\vo\agents\jungle_male_epic\afm2_omw_to_plant_a_02.vsnd_c
 play \sounds\vo\agents\jungle_male_epic\afm2_omw_to_plant_a_03.vsnd_c
 play \sounds\vo\agents\jungle_male_epic\afm2_omw_to_plant_b_01.vsnd_c
-play \sounds\vo\agents\jungle_mal
+play \sounds\vo\agents\jungle
