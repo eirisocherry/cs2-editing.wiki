@@ -31,6 +31,7 @@ play \sounds\physics\concrete\concrete_break3.vsnd_c
 play \sounds\common\talk.vsnd_c
 play \sounds\physics\metal\playertags_pickup_deny.vsnd_c
 play \sounds\physics\concrete\rock_impact_soft3.vsnd_c
+play \sounds\ui\item_paper_pickup.vsnd_c
 
 
 
@@ -8878,5 +8879,4 @@ play \sounds\vo\agents\jungle_male_epic\afm2_omw_to_hostage_05.vsnd_c
 play \sounds\vo\agents\jungle_male_epic\afm2_omw_to_plant_a_01.vsnd_c
 play \sounds\vo\agents\jungle_male_epic\afm2_omw_to_plant_a_02.vsnd_c
 play \sounds\vo\agents\jungle_male_epic\afm2_omw_to_plant_a_03.vsnd_c
-play \sounds\vo\agents\jungle_male_epic\afm2_omw_to_plant_b_01.vsnd_c
-play \sounds\vo\agents\jungle
+play \sounds\vo\agents\jungle_male_epic\afm2_omw_to_plant_b_01.vsnd
