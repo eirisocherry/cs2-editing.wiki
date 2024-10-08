@@ -30,6 +30,7 @@ play \sounds\physics\metal\chain_impact_hard1.vsnd_c
 play \sounds\physics\concrete\concrete_break3.vsnd_c
 play \sounds\common\talk.vsnd_c
 play \sounds\physics\metal\playertags_pickup_deny.vsnd_c
+play \sounds\physics\concrete\rock_impact_soft3.vsnd_c
 
 
 
