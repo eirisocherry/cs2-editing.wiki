@@ -29,7 +29,6 @@ play \sounds\ambient\playonce\weather\thunder4.vsnd_c
 play \sounds\physics\metal\chain_impact_hard1.vsnd_c
 play \sounds\physics\concrete\concrete_break3.vsnd_c
 play \sounds\common\talk.vsnd_c
-play common\stuck1
 play \sounds\physics\metal\playertags_pickup_deny.vsnd_c
 
 
