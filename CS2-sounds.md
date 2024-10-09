@@ -1,5 +1,5 @@
 ```
-//volume of the sounds triggered with a 'play' command
+//volume of the sounds triggered with the 'play' command
 snd_toolvolume 0.1
 
 
@@ -8879,4 +8879,4 @@ play \sounds\vo\agents\jungle_male_epic\afm2_omw_to_hostage_05.vsnd_c
 play \sounds\vo\agents\jungle_male_epic\afm2_omw_to_plant_a_01.vsnd_c
 play \sounds\vo\agents\jungle_male_epic\afm2_omw_to_plant_a_02.vsnd_c
 play \sounds\vo\agents\jungle_male_epic\afm2_omw_to_plant_a_03.vsnd_c
-play \sounds\vo\agents\jungle_male_epic\afm2_omw_to_plant_b_01.vsnd
+play \sounds\vo\agents\jun
