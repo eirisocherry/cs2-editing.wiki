@@ -147,7 +147,8 @@ Place `junior.fx` to `<reshade_folder>\reshade-shaders\Shaders`
 
 4. Open `_core.cfg` and switch recording preset to `utTrueSplit` (don't forget to save changes)  
 5. Type `fe` in the console to apply changes  
-6. Start recording  
+6. Do the recording  
+7. Enjoy your depth  
 
 <br>
 </details>
@@ -170,7 +171,7 @@ Place `junior.fx` to `<reshade_folder>\reshade-shaders\Shaders`
 
 4. Open `_core.cfg` and switch recording preset to `utTrueSplit` (don't forget to save changes)  
 5. Type `fe` in the console to apply changes you made in `_core.cfg`  
-6. Start recording  
+6. Do the recording  
 
 ### How to convert `RGB depth` to `Grayscale depth`  
 > 
@@ -190,8 +191,10 @@ return vec3(val);
 ![image](https://github.com/user-attachments/assets/1659db10-3d9d-4561-bdfd-bb3f15c040cf)
 
 5. Add the video to render queue (ctrl + m)
-6. Export as EXR  
+6. Export as EXR sequence  
+![image](https://github.com/user-attachments/assets/d7ae326d-e5bd-49a1-831b-dcfc18ef11e4)
 7. Import back to AE and set the framerate of your original rgb depth  
+![image](https://github.com/user-attachments/assets/84c344b6-4420-4fb3-878a-60b8296d32e4)  
 
 <br>
 </details>
