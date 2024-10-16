@@ -102,15 +102,6 @@ Notepad++ (handy notepad): https://notepad-plus-plus.org/downloads/
 
 
 <details>
-<summary> Reshade </summary>
-<br>
-
-<br>
-</details>
-
-
-
-<details>
 <summary> SFX </summary>
 <br>
 
@@ -118,6 +109,92 @@ Notepad++ (handy notepad): https://notepad-plus-plus.org/downloads/
 
 ### How to make SFX in Vegas Pro
 Tutorial: https://www.youtube.com/watch?v=sZ1bdfBcKwM  
+
+<br>
+</details>
+
+
+
+<details>
+<summary> Reshade </summary>
+<br>
+
+### Installation
+
+
+
+<br>
+</details>
+
+
+<details>
+<summary> Streams  </summary>
+<br>
+
+<details>
+<summary> >>> How to record depth  </summary>
+<br>
+
+1. Install reshade
+2. Download `junior.fx`:  
+Place `junior.fx` to `<reshade_folder>\reshade-shaders\Shaders`  
+3. Enable this reshade effect and adjust its parameters:
+> Far Plane: 50  
+> Present type: Grayscale  
+> Dithered (checked)  
+
+![image](https://github.com/user-attachments/assets/0e205bd0-af51-4949-b3e7-b50cb794060f)
+
+4. Open `_core.cfg` and switch recording preset to `utTrueSplit` (don't forget to save changes)  
+5. Type `fe` in the console to apply changes  
+6. Start recording  
+
+<br>
+</details>
+
+
+
+<details>
+<summary> >>> High precision depth </summary>
+<br>
+
+### How to record high precision depth
+1. Install reshade
+2. Download `junior.fx`:  
+Place `junior.fx` to `<reshade_folder>\reshade-shaders\Shaders`  
+3. Enable this reshade effect and adjust its parameters:
+> Far Plane: 50  
+> Present type: Full RGB  
+
+![image](https://github.com/user-attachments/assets/1c6acf14-f1cb-4ac8-877f-c66d062a91ee)  
+
+4. Open `_core.cfg` and switch recording preset to `utTrueSplit` (don't forget to save changes)  
+5. Type `fe` in the console to apply changes you made in `_core.cfg`  
+6. Start recording  
+
+### How to convert `RGB depth` to `Grayscale depth`  
+> 
+1. Install AE_tl_math (after effects plugin): https://github.com/crazylafo/AE_tl_math  
+2. Set AE project to 32bit and import rgb depth  
+3. Apply tl_maths effect and press SETUP  
+4. Paste the following glsl code:  
+```glsl
+vec3 outputRgb;
+
+// Get depth from RGB data.
+float val = inputRgb.x * 256 * 256 + inputRgb.y * 256 + inputRgb.z;
+val /= 65535;  // 2^16 - 1
+
+return vec3(val);
+```
+![image](https://github.com/user-attachments/assets/1659db10-3d9d-4561-bdfd-bb3f15c040cf)
+
+5. Add the video to render queue (ctrl + m)
+6. Export as EXR  
+7. Import back to AE and set the framerate of your original rgb depth  
+
+<br>
+</details>
 
 <br>
 </details>
