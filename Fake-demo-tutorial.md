@@ -2,7 +2,8 @@
 <summary> My configs </summary>
 <br>
 
-Download: https://github.com/eirisocherry/cs2-editing/releases  
+### Download
+https://github.com/eirisocherry/cs2-editing/releases  
 
 ### Launch options
 `-insecure -console -language english`  
@@ -43,6 +44,7 @@ Workshop maps can be found here:
 <summary> Main cores (required for plugins to work) </summary>
 <br>
 
+### Download
 CounterStrikeSharp + MetaMod installation guide: https://docs.cssharp.dev/docs/guides/getting-started.html  
 
 ### Grant your account admin perms or plugins won't work
@@ -73,6 +75,7 @@ Offical guide: https://docs.cssharp.dev/docs/admin-framework/defining-admins.htm
 <summary> >>> Weapon Paints </summary>
 <br>
 
+### Installation
 1. Download `WeaponPaints.zip`: https://github.com/Nereziel/cs2-WeaponPaints  
 Extract `gamedata` folder to `..\Counter-Strike Global Offensive\game\csgo\addons\counterstrikesharp`  
 Extract `WeaponPaints` folder to `..\Counter-Strike Global Offensive\game\csgo\addons\counterstrikesharp\plugins`  
@@ -81,15 +84,17 @@ Extract `WeaponPaints` folder to `..\Counter-Strike Global Offensive\game\csgo\a
 6. Join any CS2 map to generate `WeaponPaints.json` file and leave the game  
 7. Edit `..\Counter-Strike Global Offensive\game\csgo\addons\counterstrikesharp\configs\plugins\WeaponPaints\WeaponPaints.json`, paste your database info  and set `CmdRefreshCooldownSeconds` to `1`, so you will be able to change skins every second  
 ![image](https://github.com/user-attachments/assets/58f67689-c1dc-481a-90bc-a8af676c3f72)  
-8. Join the game and type one of the following commands in the chat (not in the console):  
+
+### Usage
+Join the game and type one of the following commands in the chat (not in the console):  
 `!skins`  
 `!knife`  
 `!gloves`  
 `!agents`  
-> [!TIP]  
-> Use https://wiki.cs.money to quickly visually overview the skins and get their names  
+
+Use https://wiki.cs.money to quickly visually overview all the existing skins in the game  
 > If new skins have been released and you wanna try them out, check if the plugin got a new version and simply repeat the installing process  
-> Of couse, new plugin releases will be delayed, don't expect the developer to update them right after the cs2 update  
+> Of course, new plugin releases will be delayed, don't expect the developer to update them right after the cs2 update  
 
 <br>
 </details>
