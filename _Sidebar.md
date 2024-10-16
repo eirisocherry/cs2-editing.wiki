@@ -1,4 +1,4 @@
-# [Tutorials]
+# Tutorials
 * [How to make CS2 edit?](https://github.com/eirisocherry/cs2-editing/wiki/How-to-make-CS2-edit%3F)
 * [Fake demo tutorial](https://github.com/eirisocherry/cs2-editing/wiki/Fake-demo-tutorial)
 #
