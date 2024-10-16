@@ -2,10 +2,13 @@
 <summary> My configs </summary>
 <br>
 
-### Download
-https://github.com/eirisocherry/cs2-editing/releases  
+### Installation
+1. Download the configs: https://github.com/eirisocherry/cs2-editing/releases  
+2. Extract them to `..\Counter-Strike Global Offensive\game\csgo\cfg`  
+3. Adjust `_reset.cfg` to your needs, so you can reset the game settings at any time  
 
 ### Launch options
+![image](https://github.com/user-attachments/assets/a9cf730e-2680-4c60-879e-b6f36be25d0c)  
 `-insecure -console -language english`  
 > `-insecure` disables VAC  
 > `-console` enables console  
@@ -17,6 +20,8 @@ https://github.com/eirisocherry/cs2-editing/releases
 3. Join a map
 4. Type `fake` or press `[F1]` to enable custom gamemode
 5. Read the pop-up menu to learn more about the config
+
+If you want to adjust the config, edit `_fake.cfg`
 
 <br>
 </details>
