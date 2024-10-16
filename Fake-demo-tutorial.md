@@ -71,6 +71,8 @@ Offical guide: https://docs.cssharp.dev/docs/admin-framework/defining-admins.htm
 <summary> Plugins </summary>
 <br>
 
+Plugins list: https://www.ghostcap.com/cs2-plugins-list/  
+
 <details>
 <summary> >>> Weapon Paints </summary>
 <br>
