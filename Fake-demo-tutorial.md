@@ -1,4 +1,7 @@
-### My configs
+<details>
+<summary> My configs </summary>
+<br>
+
 Download: https://github.com/eirisocherry/cs2-editing/releases  
 
 ### Launch options
@@ -14,10 +17,15 @@ Download: https://github.com/eirisocherry/cs2-editing/releases
 4. Type `fake` or press `[F1]` to enable custom gamemode
 5. Read the pop-up menu to learn more about the config
 
+<br>
+</details>
 
 
-#
-### Sharing
+
+<details>
+<summary> Sharing </summary>
+<br>
+
 When sharing demos:
 1. Use the following naming format: `<kills>_<weapon>_<kill_type>_<map>` (ex: 1k_r8_jumpshot_mirage)  
 2. Don't forget to attach links to workshop maps you were using (ex: https://steamcommunity.com/sharedfiles/filedetails/?id=3082340867)  
@@ -26,10 +34,15 @@ Workshop maps can be found here:
 ![image](https://github.com/user-attachments/assets/7aa9c513-d0ea-47b6-a722-88c29d6a9910)  
 ![image](https://github.com/user-attachments/assets/031ad949-362d-4442-8f21-1ef9bdf5202c)  
 
+<br>
+</details>
 
 
-#
-### Main cores
+
+<details>
+<summary> Main cores (required for plugins to work) </summary>
+<br>
+
 CounterStrikeSharp + MetaMod installation guide: https://docs.cssharp.dev/docs/guides/getting-started.html  
 
 ### Grant your account admin perms or plugins won't work
@@ -47,8 +60,19 @@ Offical guide: https://docs.cssharp.dev/docs/admin-framework/defining-admins.htm
 ```
 4. Don't forget to save the changes
 
-#
-### Weapon Paints
+<br>
+</details>
+
+
+
+<details>
+<summary> Plugins </summary>
+<br>
+
+<details>
+<summary> >>> Weapon Paints </summary>
+<br>
+
 1. Download `WeaponPaints.zip`: https://github.com/Nereziel/cs2-WeaponPaints  
 Extract `gamedata` folder to `..\Counter-Strike Global Offensive\game\csgo\addons\counterstrikesharp`  
 Extract `WeaponPaints` folder to `..\Counter-Strike Global Offensive\game\csgo\addons\counterstrikesharp\plugins`  
@@ -57,7 +81,7 @@ Extract `WeaponPaints` folder to `..\Counter-Strike Global Offensive\game\csgo\a
 6. Join any CS2 map to generate `WeaponPaints.json` file and leave the game  
 7. Edit `..\Counter-Strike Global Offensive\game\csgo\addons\counterstrikesharp\configs\plugins\WeaponPaints\WeaponPaints.json`, paste your database info  and set `CmdRefreshCooldownSeconds` to `1`, so you will be able to change skins every second  
 ![image](https://github.com/user-attachments/assets/58f67689-c1dc-481a-90bc-a8af676c3f72)  
-8. Join the game and type in one of the following commands in the chat (not in the console):  
+8. Join the game and type one of the following commands in the chat (not in the console):  
 `!skins`  
 `!knife`  
 `!gloves`  
@@ -66,3 +90,9 @@ Extract `WeaponPaints` folder to `..\Counter-Strike Global Offensive\game\csgo\a
 > Use https://wiki.cs.money to quickly visually overview the skins and get their names  
 > If new skins have been released and you wanna try them out, check if the plugin got a new version and simply repeat the installing process  
 > Of couse, new plugin releases will be delayed, don't expect the developer to update them right after the cs2 update  
+
+<br>
+</details>
+
+<br>
+</details>
