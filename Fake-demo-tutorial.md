@@ -82,7 +82,7 @@ Plugins list: https://www.ghostcap.com/cs2-plugins-list/
 Extract `gamedata` folder to `..\Counter-Strike Global Offensive\game\csgo\addons\counterstrikesharp`  
 Extract `WeaponPaints` folder to `..\Counter-Strike Global Offensive\game\csgo\addons\counterstrikesharp\plugins`  
 4. Edit `..\Counter-Strike Global Offensive\game\csgo\addons\counterstrikesharp\configs\core.json` and set `FollowCS2ServerGuidelines` to `false`
-5. Generate MySQL database: https://www.freesqldatabase.com  
+5. Generate MySQL database: https://www.freesqldatabase.com  or https://www.freemysqlhosting.net  
 6. Join any CS2 map to generate `WeaponPaints.json` file and leave the game  
 7. Edit `..\Counter-Strike Global Offensive\game\csgo\addons\counterstrikesharp\configs\plugins\WeaponPaints\WeaponPaints.json`, paste your database info  and set `CmdRefreshCooldownSeconds` to `1`, so you will be able to change skins every second  
 ![image](https://github.com/user-attachments/assets/58f67689-c1dc-481a-90bc-a8af676c3f72)  
