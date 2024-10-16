@@ -56,7 +56,68 @@ HLAE support server: https://discord.com/invite/NGp8qhN
 6. Extract archive content to the 'HLAE' folder you created earlier with replacement  
 ![image](https://github.com/user-attachments/assets/45f68eca-1c3f-4f75-8776-1a0aa20c8d08)  
 
+<br>
+</details>
 
+
+
+<details>
+<summary> FFMPEG (video recording) </summary>
+<br>
+
+### Installation
+1. Download FFMPEG: https://ffmpeg.org/download.html  
+Direct link: https://www.gyan.dev/ffmpeg/builds/ffmpeg-git-full.7z  
+Extract archive content to `..\HLAE\ffmpeg` like this:  
+![image](https://github.com/user-attachments/assets/6d36cef5-9f0d-49e9-bf70-c2443f6474cb)  
+
+2. Install K-Lite Codec Pack (standart): https://codecguide.com/download_kl.htm  
+It's a good video player that can play almost every video/audio without any issues  
+
+3. Install these codecs to be able to import them into video editing software:  
+Ut Video Codec (.avi): https://www.videohelp.com/software/Ut-Video-Codec-Suite  
+Quicktime Codec (.mov): https://support.apple.com/en-us/106375  
+
+<br>
+</details>
+
+
+
+<details>
+<summary> My configs </summary>
+<br>
+
+### Installation
+1. Download the configs: https://github.com/eirisocherry/cs2-editing/releases  
+2. Extract them to `..\Counter-Strike Global Offensive\game\csgo\cfg`  
+3. Adjust `_reset.cfg` to your needs, so you can reset the game settings at any time  
+4. Adjust `_core.cfg`, set output recording folder, binds types etc (you can do it later)  
+
+### Optional
+Notepad++ (handy notepad): https://notepad-plus-plus.org/downloads/  
+
+<br>
+</details>
+
+
+
+<details>
+<summary> Reshade </summary>
+<br>
+
+<br>
+</details>
+
+
+
+<details>
+<summary> SFX </summary>
+<br>
+
+### How to extract CS2 sounds
+
+### How to make SFX in Vegas Pro
+Tutorial: https://www.youtube.com/watch?v=sZ1bdfBcKwM  
 
 <br>
 </details>
