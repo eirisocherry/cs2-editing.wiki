@@ -1,1 +1,1 @@
-Welcome to the cs2-editing wiki!
+# There's a menu on the right! ---------------------------------->
