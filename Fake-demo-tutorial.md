@@ -63,6 +63,6 @@ Extract `WeaponPaints` folder to `..\Counter-Strike Global Offensive\game\csgo\a
 `!gloves`  
 `!agents`  
 > [!TIP]  
-> Use https://wiki.cs.money to quickly find the skins you like  
+> Use https://wiki.cs.money to quickly visually overview the skins and get their names  
 > If new skins have been released and you wanna try them out, check if the plugin got a new version and simply repeat the installing process  
-> Ofc new plugin releases will be delayed, don't expect the developer to update them right after the cs2 update  
+> Of couse, new plugin releases will be delayed, don't expect the developer to update them right after the cs2 update  
