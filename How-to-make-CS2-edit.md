@@ -180,7 +180,7 @@ Place `junior.fx` to `<reshade_folder>\reshade-shaders\Shaders`
 1. Install AE_tl_math (after effects plugin): https://github.com/crazylafo/AE_tl_math  
 2. Set AE project to 32bit and import rgb depth  
 3. Apply tl_maths effect and press SETUP  
-4. Paste the following glsl code:  
+4. Paste the following glsl code and hit APPLY:  
 ```glsl
 vec3 outputRgb;
 
