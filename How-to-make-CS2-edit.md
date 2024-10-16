@@ -114,6 +114,13 @@ Notepad++ (handy notepad): https://notepad-plus-plus.org/downloads/
 <br>
 
 ### How to extract CS2 sounds
+1. Download Source2Viewer: https://valveresourceformat.github.io/  
+2. Open Source2Viewer, go to `File -> Open` and specify the `..\Counter-Strike Global Offensive\game\csgo\pak01_dir.vpk` file  
+3. Right click the `sounds` folder and press `Decompile & export` 
+4. Output=sound, press `continue` and specify the output folder you want to extract sounds to
+5. Wait till exporting is finished
+
+https://github.com/user-attachments/assets/1e8a188f-7103-4ccc-8446-93574bf3dff4  
 
 ### How to make SFX in Vegas Pro
 Tutorial: https://www.youtube.com/watch?v=sZ1bdfBcKwM  
