@@ -102,7 +102,7 @@ Notepad++ (handy notepad): https://notepad-plus-plus.org/downloads/
 
 
 <details>
-<summary> CS2 Sounds (SFX) </summary>
+<summary> Sounds (SFX) </summary>
 <br>
 
 ### How to extract CS2 sounds
