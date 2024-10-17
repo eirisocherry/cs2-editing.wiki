@@ -222,6 +222,12 @@ return vec3(val);
 <summary> >>> 4k resolution without 4k monitor </summary>
 <br>
 
+
+### What's the point of setting 4k resolution?
+Junior.fx splits the screen/resolution into 4 pieces:  
+1920x1080 recording outputs two small 960x540 videos (960x540 resolution is way too small)  
+3840x2160 recording outputs two 1920x1080 videos (1920x1080 is good, that's why you need to set your resolution to 4k)  
+
 ### NVIDIA
 1. Go to `NVIDIA Control Panel > Manage 3D Settings`  
 Set `DSR - Factors` to `4X`, `DSR - Smoothness` to `0%` and hit [Apply]  
