@@ -16,7 +16,7 @@
 
 ### Installation
 1. Download the latest .zip version: https://github.com/advancedfx/advancedfx/releases/latest
-2. Create empty `HLAE` folder and extract archive content to it
+2. Create an empty `HLAE` folder and extract archive content to it
 
 ### Usage
 1. Open HLAE.exe  
