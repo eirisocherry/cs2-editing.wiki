@@ -247,7 +247,7 @@ I don't have AMD, but i know it has similar feature, try searching something lik
 ### Once you set 4k resolution in windows
 1. Open HLAE.exe  
 2. Go to: Tools -> Developer -> Custom Loader  
-Multiply your current resolution by 2 (i had -w 1920 -1080, 1920x2=3840 1080x2=2160, so i set -w 3840 -h 2160)  
+Multiply your current resolution by 2 (i had -w 1920 -h 1080, 1920x2=3840 1080x2=2160, so i set -w 3840 -h 2160)  
 ![image](https://github.com/user-attachments/assets/68c12246-8e11-48bf-8bff-f8fa414b7f52)  
 
 <br>
