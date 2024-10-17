@@ -44,7 +44,7 @@ Environment variables: `USRLOCALCSGO=<PATH_TO_MVM_FOLDER>`
 To launch the game via HLAE, simply press `OK`  
 
 ### If you get errors
-HLAE support server: https://discord.com/invite/NGp8qhN  
+Join HLAE support server: https://discord.com/invite/NGp8qhN  
 
 ### How to update HLAE
 1. Launch HLAE  
