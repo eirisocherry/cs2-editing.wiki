@@ -223,21 +223,20 @@ return vec3(val);
 <br>
 
 ### NVIDIA
-1. Go to NVIDIA Control Panel > Manage 3D Settings  
+1. Go to `NVIDIA Control Panel > Manage 3D Settings`  
 Set `DSR - Factors` to `4X`, `DSR - Smoothness` to `0%` and hit [Apply]  
 ![image](https://github.com/user-attachments/assets/cf5b3e34-aca2-4558-81f9-f48b0b87d303)  
 
-2. Go to NVIDIA Control Panel > Change resolution  
+2. Go to `NVIDIA Control Panel > Change resolution`  
 Find `Dynamic Super Resolution` category and set resolution to 4k (3840x2160)  
 ![image](https://github.com/user-attachments/assets/c685cb20-7891-44d5-bf43-3144878970d5)  
 
-3. When you done recording the game, go to NVIDIA Control Panel > Change resolution  
+3. When you done recording the game, go to `NVIDIA Control Panel > Change resolution`  
 Find `PC` category and choose your native resolution (1920x1080 in my case)  
-![image](https://github.com/user-attachments/assets/ddff291a-43b4-4030-a61c-9e0d05a542b5)
-
+![image](https://github.com/user-attachments/assets/ddff291a-43b4-4030-a61c-9e0d05a542b5)  
 
 ### AMD
-Try this: https://www.youtube.com/watch?v=EV6p_zp0Dlo  
+I don't have AMD, but i know it has similar feature, try searching something like `How to enable AMD Super Resolution` on youtube  
 
 <br>
 </details>
