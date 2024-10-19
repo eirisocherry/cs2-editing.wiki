@@ -299,3 +299,21 @@ https://github.com/user-attachments/assets/870abdf7-4395-4111-a443-79b065c77361
 
 <br>
 </details>
+
+
+
+<details>
+<summary> Missing features </summary>
+<br>
+
+### How to find out about new HLAE features and changes
+1. Read HLAE changelogs: https://github.com/advancedfx/advancedfx/releases  
+2. Read HLAE official wiki: https://github.com/advancedfx/advancedfx/wiki/AfxHookSource2  
+3. Read my configs changelogs: https://github.com/eirisocherry/cs2-editing/releases  
+
+### Missing features compared to CSGO (October 19, 2024)
+No layers  
+No calcs  
+
+<br>
+</details>
