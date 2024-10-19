@@ -24,4 +24,4 @@ this command allows you to change FOV without disabling scope's zoom animation
 **Game (fake demo related)**  
 - You can't respawn bots by holding a button anymore  
 To respawn bots you need either to restart the game (`mp_restartgame 1`) or enable auto-respawn, so the bots will automatically respawn on death  
-- `mat_fillrate` was deleted (this commands allows you to to disable flashbang white screen)  
+- `mat_fillrate` was deleted (this commands allows you to to disable white screen flashbang creates)  
