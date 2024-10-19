@@ -191,7 +191,7 @@ The huge peace of code below allows you to
 1. Toggle dof by pressing [/] or typing `dof1`/`dof0` in the console  
 2. Move dof focus point 'closer to you/further away' by pressing [<] [>]  
 
-Try to undestand this code yourself (works only with HLAE in demos):  
+Try to undestand this code yourself (works only with HLAE in demo):  
 ```
 sv_cheats 1			// Allow cheat commands
 mirv_cvar_unlock_sv_cheats	// Unlock console commands that require 'sv_cheats 1'
