@@ -17,7 +17,7 @@
 
 ### Usage
 1. Join the game  
-2. Type `exec _core` and `fake` in the console  
+2. Type `exec _core`, `reset` and `fake` in the console  
 3. Join a map  
 4. Type `fake` or press `[F1]` to enable custom gamemode  
 5. Read the pop-up menu to learn more about the config  
@@ -51,7 +51,7 @@ Workshop maps can be found here:
 <br>
 
 ### Download
-CounterStrikeSharp + MetaMod installation guide: https://docs.cssharp.dev/docs/guides/getting-started.html  
+CounterStrikeSharp and MetaMod installation guide: https://docs.cssharp.dev/docs/guides/getting-started.html  
 
 ### Grant your account admin perms or plugins won't work
 Offical guide: https://docs.cssharp.dev/docs/admin-framework/defining-admins.html
@@ -125,7 +125,7 @@ Use https://wiki.cs.money to quickly visually overview all the existing skins in
 3. Remove `-insecure` option from launch options to be able to join VAC secured servers:  
 `-console -language english`  
 ![image](https://github.com/user-attachments/assets/617d1927-589f-4696-817a-c5deb39fcf96)  
-4. Join the game and type in `exec _reset` to reset your game settings  
+4. Join the game and type `exec _reset` in the console to reset the game settings  
 
 <br>
 </details>
@@ -141,10 +141,15 @@ Use https://wiki.cs.money to quickly visually overview all the existing skins in
 3. Add `-insecure` option to launch options (otherwise plugins won't work):  
 `-insecure -console -language english`  
 ![image](https://github.com/user-attachments/assets/a9cf730e-2680-4c60-879e-b6f36be25d0c)  
-4. Join the game  
-5. Type `exec _core` and `fake` in the console  
-6. Join a map  
-7. Type `fake` or press `[F1]` to enable custom gamemode  
+4. Join the game and type in `meta list` to make sure plugins are enabled  
+A) If no errors, you can start using fake cfg:  
+![image](https://github.com/user-attachments/assets/97ac0416-4e67-46b7-8b88-2e36fdaa1469)  
+- Type `exec _core`, `reset` and `fake` in the console  
+- Join a map  
+- Type `fake` or press `[F1]` to enable custom gamemode  
+B) If you got an error then try reinstalling CounterStrikeSharp and MetaMod  
+![image](https://github.com/user-attachments/assets/813aa00d-2d78-436a-bc18-48ba0f18c9fc)  
+C) If you didn't get an error, but your plugins are not working, try reinstalling them  
 
 <br>
 </details>
