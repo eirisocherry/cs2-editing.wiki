@@ -4,7 +4,7 @@
 
 # Misc
 * [Configs information] 
-* [Scripting guide]()  
+* [Scripting guide] 
 * [CS2 sounds](https://github.com/eirisocherry/cs2-editing/wiki/CS2-sounds)  
 
 # Help
