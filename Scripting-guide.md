@@ -115,13 +115,15 @@ function
 ```
 
 Every time you type `function` in the console  
-it will activate `function_on` alias  
-that will activate some commands and rebind `function` alias, so it activates `function_off` or `function_on` alias next time  
+it will activate `function_on`/`function_off` alias  
+that will activate some commands and rebind `function` alias, so it activates `function_off`/`function_on` alias next time  
 
-Example, toggle alias that freezes/unfreezes bots:  
-`alias "botstop" "botstop_on"`  
-`alias "botstop_on" "alias botstop botstop_off; bot_stop 1; echo [x] BOTS have been STOPPED; play common\wpn_denyselect"`  
-`alias "botstop_off" "alias botstop botstop_on; bot_stop 0; echo (+) BOTS are MOVING; play ui\beepclear"`  
+Example, `nocliptoggle` toggle alias:  
+```																
+alias "nocliptoggle" "nocliptoggle_on"
+alias "nocliptoggle_on" "noclip 1; alias nocliptoggle nocliptoggle_off"
+alias "nocliptoggle_off" "noclip 0; alias nocliptoggle nocliptoggle_on"
+```
 
 <br>
 </details>
@@ -132,21 +134,25 @@ Example, toggle alias that freezes/unfreezes bots:
 <summary> Toggle bind </summary>
 <br>
 
-### How to create a toggle bind?  
+### How to create a simple toggle bind?
+bind "<key>" "toggle <command> <value1> <value2>"  
+Example: `bind "mouse5" "toggle host_timescale 0.3 1"` // Toggle game speed when pressing Side Mouse Button  
+
+### How to create an advanced toggle bind?  
 Create a toggle alias and then just bind the main alias to a keyboard key  
 ```
-bind <key> "function" // Bind 'function' toggle alias to a keyboard key
+bind <key> "function" // Bind `function` toggle alias to a keyboard key
 alias "function" "function_on"
 alias "function_on" "<command1; command2; commandN>; alias function function_off"
 alias "function_off" "<command1; command2; commandN>; alias function function_on"
 ```
 
-Example, chat visibility toggle bind:  
+Example, noclip toggle bind:  
 ```
-bind "p" "chat"
-alias "chat" "chat_on"
-alias "chat_on" "alias chat chat_off; cl_chatfilters 63; echo +chat; play ui\beepclear"
-alias "chat_off" "alias chat chat_on; cl_chatfilters 0; echo -chat; play common\wpn_denyselect"
+bind "v" "nocliptoggle"
+alias "nocliptoggle" "nocliptoggle_on"
+alias "nocliptoggle_on" "noclip 1; alias nocliptoggle nocliptoggle_off"
+alias "nocliptoggle_off" "noclip 0; alias nocliptoggle nocliptoggle_on"
 ```
 
 <br>
@@ -165,11 +171,11 @@ alias "+function" "<command1; command2; commandN>"	// Activate certain commands 
 alias "-function" "<command1; command2; commandN>"	// Activate another certain commands when unholding a key
 ```
 
-Example, slow demo playback speed hold bind:
+Example, fast game speed hold bind:
 ```
-bind b "+slow"
-alias "+slow" "host_timescale 0; host_framerate 300; demo_resume; mirv_input cfg ksens 0; mirv_input cfg msens 0.12"
-alias "-slow" "host_timescale 0; host_framerate 10000000; demo_resume; mirv_input cfg ksens 30000; mirv_input cfg msens 2000"
+bind "z" "+fast"
+alias "+fast" "host_timescale 10"
+alias "-fast" "host_timescale 1"
 ```
 
 <br>
