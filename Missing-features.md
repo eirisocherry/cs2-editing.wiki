@@ -22,6 +22,12 @@ this command allows you to change FOV without disabling scope's zoom animation
 - Brightness value command was deleted (`mat_force_tonemap_scale`)  
 
 **Game (fake demo related)**  
+- `weapon_recoil_scale` was deleted (you need to control spray manually now)  
 - You can't respawn bots by holding a button anymore  
-To respawn bots you need either to restart the game (`mp_restartgame 1`) or enable auto-respawn, so the bots will automatically respawn on death  
-- `mat_fillrate` was deleted (this commands allows you to to disable white screen flashbang creates)  
+to respawn bots you need either to restart the game (`mp_restartgame 1`) or enable auto-respawn (this way bots will automatically respawn, until you disable auto-respawn and restart the game)  
+- `mat_fillrate` was deleted (you can't disable white screen flashbang creates anymore)  
+- `r_cleardecals` was deleted (you can't clear decals anymore)  
+- No bot mimic plugin  
+- No damage multiplier plugin  
+- No weapons cleaner plugin  
+- No esp plugin  
