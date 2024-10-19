@@ -271,7 +271,7 @@ bind "." "next_dof_state; alias current_dof_state next_dof_state; play \sounds\p
 
 `incrementvar` allows you to increase/descrease command value by a certain amount between two chosen values  
 
-`bind "<key>" "incrementvar <command> <start_value> <end_value> <increase/decrease_value_by>`  
+`bind "<key>" "incrementvar <command> <start_value> <end_value> <increase/decrease_value_by>"`  
 
 For example, these binds allow you to decrease/increase FOV by 15 in the range of 0-75 by pressing [Up Arrow]/[Down Arrow]:  
 ```
