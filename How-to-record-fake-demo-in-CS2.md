@@ -8,11 +8,12 @@
 3. Adjust `_reset.cfg` to your needs, so you can reset the game settings at any time  
 
 ### Launch options
-![image](https://github.com/user-attachments/assets/a9cf730e-2680-4c60-879e-b6f36be25d0c)  
 `-insecure -console -language english`  
 > `-insecure` disables VAC  
 > `-console` enables console  
 > `-language english` sets game language to english  
+![image](https://github.com/user-attachments/assets/a9cf730e-2680-4c60-879e-b6f36be25d0c)  
+
 
 ### Usage
 1. Join the game
@@ -102,6 +103,67 @@ Join the game and type one of the following commands in the chat (not in the con
 Use https://wiki.cs.money to quickly visually overview all the existing skins in the game  
 > If new skins have been released and you wanna try them out, check if the plugin got a new version and simply repeat the installing process  
 > Of course, new plugin releases will be delayed, don't expect the developer to update them right after the cs2 update  
+
+<br>
+</details>
+
+<br>
+</details>
+
+
+
+<details>
+<summary> How to disable plugins (required to be able to play on VAC secured servers) </summary>
+<br>
+
+<details>
+<summary> >>> How to disable plugins (in case you want to play on VAC secured servers) </summary>
+<br>
+
+1. Go to: `..\Counter-Strike Global Offensive\game\csgo` 
+2. Rename `addons` folder to `xaddons`  
+3. Remove `-insecure` option from launch options to be able to join VAC secured servers:  
+`-console -language english`  
+![image](https://github.com/user-attachments/assets/617d1927-589f-4696-817a-c5deb39fcf96)  
+4. Join the game and type in `exec _reset`, to reset your game settings  
+
+<br>
+</details>
+
+
+
+<details>
+<summary> >>> How to enable plugins (in case you want to record a fake demo with plugins) </summary>
+<br>
+
+1. Go to: `..\Counter-Strike Global Offensive\game\csgo`  
+2. Rename `xaddons` folder to `addons`  
+3. Add `-insecure` option to launch options (otherwise plugins won't work):  
+`-insecure -console -language english`  
+![image](https://github.com/user-attachments/assets/a9cf730e-2680-4c60-879e-b6f36be25d0c)  
+
+4. Join the game and type in `exec _core` and `exec _fake`, to reset your game settings  
+5. Join a map
+6. Type `fake` or press `[F1]` to enable custom gamemode
+7. Read the pop-up menu to learn more about the config
+
+<br>
+</details>
+
+
+
+<details>
+<summary> >>> My plugins still don't work </summary>
+<br>
+
+In case you accidentally launched the game with enabled plugins and without `-insecure` and the game automatically verified its files  
+Or you manually verified game files  
+
+1. Open `..\Counter-Strike Global Offensive\game\csgo\gameinfo.gi`
+2. Create a new line underneath `Game_LowViolence csgo_lv` and add `Game csgo/addons/metamod`  
+Should look like this:  
+![image](https://github.com/user-attachments/assets/0991f468-8c0a-4834-8fbc-992393805a72)  
+3. Enable/disable plugins  
 
 <br>
 </details>
