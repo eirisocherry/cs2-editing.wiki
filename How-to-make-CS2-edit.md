@@ -303,17 +303,31 @@ https://github.com/user-attachments/assets/870abdf7-4395-4111-a443-79b065c77361
 
 
 <details>
-<summary> Missing features </summary>
+<summary> Stay informed </summary>
 <br>
 
-### How to find out about new HLAE features and changes
-1. Read HLAE changelogs: https://github.com/advancedfx/advancedfx/releases  
-2. Read HLAE official wiki: https://github.com/advancedfx/advancedfx/wiki/AfxHookSource2  
-3. Read my configs changelogs: https://github.com/eirisocherry/cs2-editing/releases  
+### How to find out about new features and changes
+**[HLAE]**  
+HLAE official wiki: https://github.com/advancedfx/advancedfx/wiki/AfxHookSource2  
+HLAE changelog: https://github.com/advancedfx/advancedfx/releases  
+HLAE feature request/issue report: https://github.com/advancedfx/advancedfx/issues  
+HLAE support discord server: https://discord.com/invite/NGp8qhN  
+
+**[Game]**  
+CS2 changelog: https://www.counter-strike.net/news/updates  
+
+**[My configs]**  
+My configs changelog: https://github.com/eirisocherry/cs2-editing/releases  
+My support discord server: https://discord.gg/AAJxThhbBf  
 
 ### Missing features compared to CSGO (October 19, 2024)
+**[HLAE]**  
 No layers  
 No calcs  
+
+**[Game]**  
+No on-the-screen console  
+
 
 <br>
 </details>
