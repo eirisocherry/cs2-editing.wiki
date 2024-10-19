@@ -273,7 +273,7 @@ bind "." "next_dof_state; alias current_dof_state next_dof_state; play \sounds\p
 
 `bind "<key>" "incrementvar <command> <start_value> <end_value> <increase/decrease_value_by>`  
 
-For example, these binds allow you to 'decrease/increase FOV by 15' by pressing [Up Arrow]/[Down Arrow] in the range 0-75:  
+For example, these binds allow you to decrease/increase FOV by 15 in the range of 0-75 by pressing [Up Arrow]/[Down Arrow]:  
 ```
 bind "uparrow" "incrementvar fov_cs_debug 0 75 -15"
 bind "downarrow" "incrementvar fov_cs_debug 0 75 15"
