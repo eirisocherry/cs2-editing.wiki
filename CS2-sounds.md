@@ -1,10 +1,8 @@
 ```
-//volume of the sounds triggered with the 'play' command
+// Volume of the sounds triggered with the 'play' command
 snd_toolvolume 0.1
 
-
-
-//useful sounds
+// Useful sounds
 play \sounds\physics\wood\wood_solid_impact_soft1.vsnd_c
 play \sounds\physics\wood\wood_solid_impact_soft3.vsnd_c
 play \sounds\buttons\bell1.vsnd_c
@@ -35,7 +33,7 @@ play \sounds\ui\item_paper_pickup.vsnd_c
 
 
 
-//all sounds
+// All sounds (some sounds are missing)
 play \sounds\ambient\ambience\rainscapes\thunder_close01.vsnd_c
 play \sounds\ambient\ambience\rainscapes\thunder_close02.vsnd_c
 play \sounds\ambient\ambience\rainscapes\thunder_close03.vsnd_c
@@ -8879,4 +8877,4 @@ play \sounds\vo\agents\jungle_male_epic\afm2_omw_to_hostage_05.vsnd_c
 play \sounds\vo\agents\jungle_male_epic\afm2_omw_to_plant_a_01.vsnd_c
 play \sounds\vo\agents\jungle_male_epic\afm2_omw_to_plant_a_02.vsnd_c
 play \sounds\vo\agents\jungle_male_epic\afm2_omw_to_plant_a_03.vsnd_c
-play \sounds\vo\agents\jun
+play \sounds\vo\agents\j
