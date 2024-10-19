@@ -19,7 +19,7 @@ this command allows you to change FOV without disabling scope's zoom animation
 - No on-the-screen console  
 - Events command was deleted (`demo_listimportantticks`)  
 - `cl_ragdoll_gravity` was deleted, it's now part of `sv_gravity`  
-- Toggle skins visibility command was deleted (`cl_custom_material_override`)  
+- Skins visibility command was deleted (`cl_custom_material_override`)  
 - Brightness value command was deleted (`mat_force_tonemap_scale`)  
 
 **Game (fake demo related)**  
