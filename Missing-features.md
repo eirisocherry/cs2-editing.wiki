@@ -2,7 +2,7 @@
 
 **HLAE**  
 - No layers (you can't record several layers such as viewmodel, world, particles etc at the same time)  
-but you can record screen + depth layers at the same time using the trick I showed in `Streams` category  
+but you can record screen + depth layers at the same time using the method I showed in [Streams](https://github.com/eirisocherry/cs2-editing/wiki/How-to-make-CS2-edit)  
 - You can't disable white screen flashbang creates in demos  
 - No mirv_calcs (you can't lock camera to a weapon)  
 but seems like it will be implemented someday: https://github.com/advancedfx/advancedfx/issues/873  
