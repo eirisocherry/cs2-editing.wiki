@@ -3,6 +3,7 @@
 **HLAE**  
 - No layers (you can't record several layers such as viewmodel, world, particles etc at the same time)  
 but you can record screen + depth layers at the same time using the trick I showed in `Streams` category  
+- You can't disable white screen flashbang creates in demos  
 - No mirv_calcs (you can't lock camera to a weapon)  
 but seems like it will be implemented someday: https://github.com/advancedfx/advancedfx/issues/873  
 - mirv_aim is not released, but you can try the beta: https://github.com/advancedfx/advancedfx/issues/976  
@@ -24,7 +25,7 @@ this command allows you to change FOV without disabling scope's zoom animation
 **Game (fake demo related)**  
 - `weapon_recoil_scale` was deleted (you need to control spray manually now)  
 - You can't respawn bots by holding a button anymore  
-to respawn bots you need either to restart the game (`mp_restartgame 1`) or enable auto-respawn (this way bots will automatically respawn, until you disable auto-respawn and restart the game)  
+to respawn bots you need to either restart the game (`mp_restartgame 1`) or enable auto-respawn (this way bots will automatically respawn, until you disable auto-respawn and restart the game)  
 - `mat_fillrate` was deleted (you can't disable white screen flashbang creates anymore)  
 - `r_cleardecals` was deleted (you can't clear decals anymore)  
 - No bot mimic plugin  
