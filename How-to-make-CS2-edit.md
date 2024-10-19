@@ -354,15 +354,3 @@ My support discord server: https://discord.gg/AAJxThhbBf
 
 <br>
 </details>
-
-
-
-<details>
-<summary> Credits </summary>
-<br>
-
-Rikki (author of editing configs and this repository): https://youtube.com/@shy_rikki  
-dtugent (creator of HLAE) and other HLAE support server members: https://discord.com/invite/NGp8qhN  
-
-<br>
-</details>
