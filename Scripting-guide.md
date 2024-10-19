@@ -1,14 +1,11 @@
 Helpful detailed guide: https://steamcommunity.com/sharedfiles/filedetails/?id=314801693  
 
 <details>
-<summary> Comment </summary>
+<summary> How to open the game console </summary>
 <br>
 
-### How to comment?
-Add `//` before the line  
-
-Example:  
-`// This line will be ignored by the game console`  
+1. Add `-console` to the game launch options  
+2. Open the game and press [~] to open the game console  
 
 <br>
 </details>
@@ -37,9 +34,40 @@ If you can't see the extensions: https://www.youtube.com/watch?v=5CJY7nbjpRk
 
 `clear`	// Clear console  
 
-`play <path to the sound>`  
-Example: `play \sounds\buttons\bell1.vsnd_c` // Play bell sound  
+`play "<path to the sound>"`  
+Example: `play "\sounds\buttons\bell1.vsnd_c"` // Play bell sound  
 All CS2 sounds: https://github.com/eirisocherry/cs2-editing/wiki/CS2-sounds  
+
+<br>
+</details>
+
+
+
+<details>
+<summary> How to create a config </summary>
+<br>
+
+1. Go to `..\Counter-Strike Global Offensive\game\csgo\cfg`  
+2. Create an empty txt file  
+3. Enable file extensions: https://www.youtube.com/watch?v=5CJY7nbjpRk  
+Rename the empty txt file from `<name>.txt` to `<config_name>.cfg`  
+Configs must have `.cfg` extension, not `.txt`, if you don't do this, you won't be able to execute the config via console  
+4. Edit `<config_name>.cfg` with a notepad and type some commands, for example:
+```
+echo "Hello, world!"
+echo "Hello, world2!"
+echo "Hello, world3!"
+```
+5. Open the game and activate your config by typing `exec <config_name>` in the game console
+Example: `exec _helloworld` // Execute `_helloworld.cfg`  
+
+6. 
+
+### How to comment?
+Add `//` before the line  
+
+Example:  
+`// This line will be ignored by the game console`  
 
 <br>
 </details>
@@ -159,7 +187,6 @@ alias "nocliptoggle_off" "noclip 0; alias nocliptoggle nocliptoggle_on"
 </details>
 
 
-
 <details>
 <summary> Hold bind </summary>
 <br>
@@ -231,6 +258,25 @@ alias "next_dof_state" "dofState3"
 
 bind "," "prev_dof_state; alias current_dof_state prev_dof_state; play \sounds\physics\concrete\rock_impact_soft3.vsnd_c"
 bind "." "next_dof_state; alias current_dof_state next_dof_state; play \sounds\physics\concrete\rock_impact_soft2.vsnd_c"
+```
+
+<br>
+</details>
+
+
+
+<details>
+<summary> Increment variable (incrementvar) </summary>
+<br>
+
+`incrementvar` allows you to increase/descrease command value by a certain amount between two chosen values  
+
+`bind "<key>" "incrementvar <command> <start_value> <end_value> <increase/decrease_value_by>`  
+
+For example, these binds allow you to 'decrease/increase FOV by 15' by pressing [Up Arrow]/[Down Arrow] in the range 0-75:  
+```
+bind "uparrow" "incrementvar fov_cs_debug 0 75 -15"
+bind "downarrow" "incrementvar fov_cs_debug 0 75 15"
 ```
 
 <br>
