@@ -79,10 +79,6 @@ Example: `unbind "j"` // Unbind `j`
 <summary> Aliases </summary>
 <br>
 
-<details>
-<summary> >>> Basics </summary>
-<br>
-
 ### What is an alias?
 I would call it a trigger, it's the same thing as a bind, but for words that you type in the console, not for keyboard keys  
 
@@ -107,7 +103,7 @@ Example: `alias "lockfps"` // Clear `lockfps` alias
 
 
 <details>
-<summary> >>> Advanced </summary>
+<summary> Toggle aliases </summary>
 <br>
 
 ### How to create a toggle alias?  
@@ -130,8 +126,7 @@ Example, toggle alias that freezes/unfreezes bots:
 <br>
 </details>
 
-<br>
-</details>
+
 
 <details>
 <summary> Toggle binds </summary>
