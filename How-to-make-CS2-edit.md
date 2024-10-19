@@ -312,7 +312,10 @@ https://github.com/user-attachments/assets/870abdf7-4395-4111-a443-79b065c77361
 but you can record screen + depth layers at the same time using the trick I showed in `Streams` category  
 - No mirv_calcs (you can't lock camera to a weapon)  
 but seems like it will be implemented someday: https://github.com/advancedfx/advancedfx/issues/873  
-- mirv_aim still in beta, you can try it here: https://github.com/advancedfx/advancedfx/issues/976  
+- mirv_aim is not released, but you can try the beta: https://github.com/advancedfx/advancedfx/issues/976  
+- mirv_fov is not released, but you can try the beta: https://github.com/advancedfx/advancedfx/blob/main/misc/mirv-script/src/snippets/mirv_script_fov.ts  
+this command allows you to change FOV without disabling scope's zoom animation  
+- No mirv_pov (POV with realistic HUD)  
 - No skinchanger for demos  
 - Can't replace player models in demos  
 
@@ -331,7 +334,7 @@ but seems like it will be implemented someday: https://github.com/advancedfx/adv
 
 
 <details>
-<summary> Stay informed </summary>
+<summary> Stay informed and get support </summary>
 <br>
 
 ### How to find out about new features and changes
@@ -348,6 +351,20 @@ CS2 leaks: https://www.youtube.com/@gabe.follower
 **[My configs]**  
 My configs changelog: https://github.com/eirisocherry/cs2-editing/releases  
 My support discord server: https://discord.gg/AAJxThhbBf  
+
+<br>
+</details>
+
+
+
+<details>
+<summary> Credits </summary>
+<br>
+
+Rikki (author of editing configs and this repository): https://youtube.com/@shy_rikki  
+Junior (creator of junior.fx): https://github.com/jooonior  
+dtugent (creator of HLAE) and other HLAE support server members: https://discord.com/invite/NGp8qhN  
+Nathan (i took some commands from his dof.cfg)
 
 <br>
 </details>
