@@ -95,7 +95,7 @@ Quicktime Codec (.mov): https://support.apple.com/en-us/106375
 
 ### Usage
 1. Join the game  
-2. Type `exec _core` in the console  
+2. Type `exec _core` and `reset` in the console  
 3. Play a demo `playdemo <demo_name>`  
 Demos folder: `..\Counter-Strike Global Offensive\game\csgo`  
 4. Activate editing config by typing `fe`  
