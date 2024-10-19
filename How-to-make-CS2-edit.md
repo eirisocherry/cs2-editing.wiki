@@ -364,7 +364,6 @@ My support discord server: https://discord.gg/AAJxThhbBf
 Rikki (author of editing configs and this repository): https://youtube.com/@shy_rikki  
 Junior (author of junior.fx): https://github.com/jooonior  
 dtugent (creator of HLAE) and other HLAE support server members: https://discord.com/invite/NGp8qhN  
-Nathan (i took some commands from his dof.cfg)  
 
 <br>
 </details>
