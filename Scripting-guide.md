@@ -174,7 +174,7 @@ echo World!;
 printHelloWorld;
 ```
 
-It will only bind `echo Hello` to the `printHelloWorld` alias, because once you type `;` the console thinks you've done passing the argument and interprets the next symbols as an absolutely new command  
+It will only bind `echo Hello` to the `printHelloWorld` alias, because once you type a semicolon `;` the console thinks you've done passing the argument and interprets the next symbols as an absolutely new command  
 
 But, if you type:  
 ```
