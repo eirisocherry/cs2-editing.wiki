@@ -250,7 +250,7 @@ alias "nocliptoggle_off" "noclip 0; alias nocliptoggle nocliptoggle_on"
 <br>
 
 ### How to create a simple toggle bind?
-bind "<key>" "toggle <command> <value1> <value2>"  
+`bind <key> "toggle <command> <value1> <value2>"`  
 Example: `bind "mouse5" "toggle host_timescale 0.3 1"` // Toggle game speed when pressing Side Mouse Button  
 
 ### How to create an advanced toggle bind?  
