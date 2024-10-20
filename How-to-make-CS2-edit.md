@@ -92,6 +92,7 @@ Quicktime Codec (.mov): https://support.apple.com/en-us/106375
 2. Extract them to `..\Counter-Strike Global Offensive\game\csgo\cfg`  
 3. Adjust `_reset.cfg` to your needs, so you can reset the game settings at any time  
 4. Adjust `_core.cfg`, set output recording folder, bind types etc. (you can do it later)  
+![image](https://github.com/user-attachments/assets/b6a48bad-240e-425f-8d5a-352c6455a54c)  
 
 ### Usage
 1. Join the game  
