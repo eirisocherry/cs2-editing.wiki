@@ -1,4 +1,4 @@
-Helpful detailed guide: https://steamcommunity.com/sharedfiles/filedetails/?id=314801693  
+Helpful detailed guide for those who don't understand mine: https://steamcommunity.com/sharedfiles/filedetails/?id=314801693  
 
 <details>
 <summary> How to open the game console </summary>
@@ -23,7 +23,7 @@ All CS2 commands (press [F3] for searching): https://developer.valvesoftware.com
 `help <command>`  
 Example: `help host_timescale` // View information about `host_timescale` command  
 
-`echo "<text>"`  
+`echo <text>`  
 Example: `echo "hi, world"` // Echo `"hi, world"` into the console  
 
 `exec <config_name>`  
@@ -34,7 +34,7 @@ If you can't see the extensions: https://www.youtube.com/watch?v=5CJY7nbjpRk
 
 `clear`	// Clear console  
 
-`play "<path to the sound>"`  
+`play <path to the sound>`  
 Example: `play "\sounds\buttons\bell1.vsnd_c"` // Play bell sound  
 All CS2 sounds: https://github.com/eirisocherry/cs2-editing/wiki/CS2-sounds  
 
@@ -44,30 +44,55 @@ All CS2 sounds: https://github.com/eirisocherry/cs2-editing/wiki/CS2-sounds
 
 
 <details>
-<summary> How to create a config </summary>
+<summary> Making a config </summary>
 <br>
 
-1. Go to `..\Counter-Strike Global Offensive\game\csgo\cfg`  
+### How to create a config?
+1. Open `..\Counter-Strike Global Offensive\game\csgo\cfg` folder  
 2. Create an empty txt file  
 3. Enable file extensions: https://www.youtube.com/watch?v=5CJY7nbjpRk  
-Rename the empty txt file from `<name>.txt` to `<config_name>.cfg`  
-Configs must have `.cfg` extension, not `.txt`, if you don't do this, you won't be able to execute the config via console  
-4. Edit `<config_name>.cfg` with a notepad and type some commands, for example:
+Rename the empty txt file from `<name>.txt` to `_helloworld.cfg`  
+Configs must have `.cfg` extension, not `.txt` (if you don't do this, you won't be able to execute the config via console)  
+4. Edit `_helloworld.cfg` with a notepad and type some commands, for example:
 ```
 echo "Hello, world!"
 echo "Hello, world2!"
 echo "Hello, world3!"
 ```
-5. Open the game and activate your config by typing `exec <config_name>` in the game console
+5. Open the game and activate your config by typing `exec <config_name>` in the game console  
 Example: `exec _helloworld` // Execute `_helloworld.cfg`  
 
-6. 
+The console will print all three lines  
 
 ### How to comment?
-Add `//` before the line  
+Edit `_helloworld.cfg` with a notepad and paste these commands:  
+```
+echo "Hello, world!" // Print first line
+echo "Hello, world2!"
+// echo "Hello, world3!"
+```
+As you can see, the console only printed first two lines (the third line was ignored, because it has `//` at the start of the line)  
 
-Example:  
-`// This line will be ignored by the game console`  
+Adding `//` at the start of a line makes the console ignore it. This is called a comment.  
+If you add `//` after a command, the command will still run, but everything after `//` is ignored.  
+
+### How to separate commands?
+[1st way]
+Just type every command on a new line
+
+Example:
+```
+echo "Hello, world!"
+echo "Hello, world2!"
+echo "Hello, world3!"
+```
+
+[2nd way]
+Type all commands on a single line and separate them with a semicolon `;`
+```
+echo "Hello, world!"; echo "Hello, world2!"; echo "Hello, world3!"
+```
+The first way works, because the game console automatically adds a semicolon `;` at the end of each line  
 
 <br>
 </details>
@@ -82,7 +107,7 @@ Example:
 Bind is a command you use to link a console command to a keyboard key  
 
 ### How to bind?
-`bind "<key>" "<command1; command2; commandN>"`  
+`bind <key> "<command1; command2; commandN>"`  
 
 Example #1: `bind "j" "+jump"` // Bind jump action to `j`  
 Example #2: `bind "m" "snd_voipvolume 0; echo Voice chat has been muted"` // Bind mute actions to `m`  
@@ -93,7 +118,7 @@ Your current custom binds: `..\Steam\userdata\<ID>\730\local\cfg\cs2_user_keys_0
 Your current config: `..\Steam\userdata\<ID>\730\local\cfg\config.cfg`  
 
 ### How to unbind?
-`unbind "<key>"`  
+`unbind <key>`  
 Example: `unbind "j"` // Unbind `j`  
 
 `unbindall` // Unbind all keyboard keys  
@@ -111,19 +136,81 @@ Example: `unbind "j"` // Unbind `j`
 I would call it a trigger, it's the same thing as a bind, but for words that you type in the console, not for keyboard keys  
 
 ### How to create an alias?
-`alias "<word>" "<command1; command2; commandN>"`  
+`alias <word> "<command1; command2; commandN>"`  
 
-Example#1: `alias "lockfps" "fps_max 120"` // Bind `fps_max 120` command to word `lockfps`  
+Example#1: `alias lockfps "fps_max 120"` // Bind `fps_max 120` command to word `lockfps`  
 `lockfps` // Activate `lockfps` alias (your framerate will be locked at 120 fps)  
 
-Example#2: `alias "gg" "say Well played!; play \sounds\ui\beepclear.vsnd_c"` // Bind `say Well played!; play \sounds\ui\beepclear.vsnd_c` to word `gg`  
+Example#2: `alias gg "say Well played!; play \sounds\ui\beepclear.vsnd_c"` // Bind `say Well played!; play \sounds\ui\beepclear.vsnd_c` to word `gg`  
 `gg` // Activate `gg` alias (it will make you say `Well played!` in the chat and play a beepclear sound)  
 
 ### How to remove an alias?
-`alias "<word>"`  
+`alias <word>`  
 or you can simply rejoin the game  
 
-Example: `alias "lockfps"` // Clear `lockfps` alias  
+Example: `alias lockfps` // Clear `lockfps` alias  
+
+<br>
+</details>
+
+
+<details>
+<summary> Double quotes </summary>
+<br>
+
+### What's the point of double quotes?
+You need to use double quotes to group several words/commands and pass it as a single argument into a command  
+
+For example, if you print:  
+```
+// alias <name> "<command1; command2; commandN>"
+alias printHelloWorld echo Hello; echo World!
+printHelloWorld
+```
+This console will interpret it as:  
+```
+alias printHelloWorld "echo Hello";
+echo World!;
+printHelloWorld;
+```
+
+It will only bind `echo Hello` to the `printHelloWorld` alias, because once you type `;` the console thinks you've done passing the argument and interprets the next symbols as an absolutely new command  
+
+But, if you type:  
+```
+alias printHelloWorld "echo Hello; echo World!"
+printHelloWorld 
+```
+Everything will be okay, the whole `echo Hello; echo World!` will be bounded to the `printHelloWorld` alias  
+because once you type double quote `"` the console will stop passing symbols into argument only if you type another double quote `"` or create a new line  
+
+### Limitation of double quotes
+You can't echo a double quote `"`  
+You can't use double quotes inside of double quotes, it's not gonna work the way you expect it to  
+The only workaround for this is to execute another config inside of a config  
+
+### How to pass double quotes inside of another double quotes?
+For example, I want to clear sound filters  
+The only way to do this is by typing `snd_filter ""`  
+
+If I make an alias, such as:  
+```
+alias clearSoundFilters "snd_filter """
+clearSoundFilters 
+```
+it's not gonna work, because the console will only pass `snd_filter` without double quotes to the alias  
+
+The workaround:  
+1. Create a config `clearSoundFilters.cfg`:  
+```
+snd_filter ""
+```
+2. Create another config `main.cfg`:  
+```
+alias clearSoundFilters "exec _clearSoundFilters"
+clearSoundFilters 
+```
+This way it will work perfectly  
 
 <br>
 </details>
