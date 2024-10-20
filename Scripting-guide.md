@@ -24,10 +24,10 @@ All CS2 commands (press [F3] for searching): https://developer.valvesoftware.com
 Example: `help host_timescale` // View information about `host_timescale` command  
 
 `echo <text>`  
-Example: `echo "hi, world"` // Echo `"hi, world"` into the console  
+Example: `echo "hi, world"` // Print `"hi, world"` into the console  
 
 `exec <config_name>`  
-Example: `exec _core`	// Execute/activate `_core.cfg`  
+Example: `exec _core` // Execute/activate `_core.cfg`  
 Configs folder: `..\Counter-Strike Global Offensive\game\csgo\cfg`  
 Configs must have `.cfg` extension, not `.txt`  
 If you can't see the extensions: https://www.youtube.com/watch?v=5CJY7nbjpRk  
