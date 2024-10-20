@@ -3,8 +3,8 @@
 * [How to record fake demo in CS2](https://github.com/eirisocherry/cs2-editing/wiki/How-to-record-fake-demo-in-CS2)  
 
 # Misc
-* [Configs information] 
-* [Scripting guide] 
+* [Configs information]  
+* [Scripting guide](https://github.com/eirisocherry/cs2-editing/wiki/Scripting-guide)  
 * [CS2 sounds](https://github.com/eirisocherry/cs2-editing/wiki/CS2-sounds)  
 
 # Help
