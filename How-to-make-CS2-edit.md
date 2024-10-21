@@ -154,7 +154,7 @@ All you need to do in custom loader is to [Browse ...] `<reshade_folder>\dxgi.dl
 <br>
 
 1. Install reshade
-2. Download `junior.fx`:  
+2. Download `junior.fx`: https://drive.google.com/file/d/1Q1N6ctyhJJeUcbMZSNeeXieprOcjH8jj/view?usp=sharing  
 Place `junior.fx` to `<reshade_folder>\reshade-shaders\Shaders`  
 > Junior.fx creator: https://github.com/jooonior  
 3. Enable this reshade effect and adjust its parameters:
@@ -180,7 +180,7 @@ Place `junior.fx` to `<reshade_folder>\reshade-shaders\Shaders`
 
 ### How to record high precision depth
 1. Install reshade
-2. Download `junior.fx`:  
+2. Download `junior.fx`: https://drive.google.com/file/d/1Q1N6ctyhJJeUcbMZSNeeXieprOcjH8jj/view?usp=sharing  
 Place `junior.fx` to `<reshade_folder>\reshade-shaders\Shaders`  
 > Junior.fx creator: https://github.com/jooonior  
 3. Enable this reshade effect and adjust its parameters:
