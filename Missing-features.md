@@ -18,7 +18,6 @@ this command allows you to change FOV without disabling scope's zoom animation
 - Can't move shadows/sun  
 - No on-the-screen console  
 - Events command was deleted (`demo_listimportantticks`)  
-- `cl_ragdoll_gravity` was deleted, it's now part of `sv_gravity`  
 - Skins visibility command was deleted (`cl_custom_material_override`)  
 - Brightness value command was deleted (`mat_force_tonemap_scale`)  
 
