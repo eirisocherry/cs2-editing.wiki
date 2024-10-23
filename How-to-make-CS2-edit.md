@@ -42,7 +42,7 @@ Environment variables: `USRLOCALCSGO=<PATH_TO_MVM_FOLDER>`
 > It means HLAE won't affect the game settings that you have when launching the game without HLAE  
 
 4. Disable all anticheats (ex: faceit anticheat) and all antiviruses (you can keep windows defender turned on)
-5. Launch the game via HLAE, by pressing `OK`  
+5. Launch the game via HLAE by pressing `OK`  
 
 ### If you get errors
 Join HLAE support server: https://discord.com/invite/NGp8qhN  
