@@ -12,5 +12,5 @@ By typing `fe` you execute all these configs (view `_core.cfg`):
 
 ### Fake demo configs
 `_fake.cfg` fake demo cfg  
-`_items.cfg` subconfig for `_fake.cfg` that allows you to get weapons via console  
+`_items.cfg` allows you to get weapons via console  
 
