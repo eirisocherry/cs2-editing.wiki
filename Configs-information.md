@@ -1,5 +1,5 @@
 ### Main configs
-`_reset.cfg` reset binds  
+`_reset.cfg` reset binds and other settings  
 `_core.cfg` main config, it has all the adjustable variables  
 
 ### Editing configs
