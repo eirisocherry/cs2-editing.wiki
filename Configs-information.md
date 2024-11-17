@@ -1,6 +1,6 @@
 `_reset.cfg` reset binds  
 
-`_core.cfg` main config, it has all the adjustable variables and is always activated as soon as you type `fe`  
+`_core.cfg` main config, it has all the adjustable variables
 `_editing.cfg` editing binds and aliases  
 `_streams.cfg` streams settings  
 `_ffmpeg.cfg` ffmpeg settings  
@@ -8,3 +8,6 @@
 
 `_fake.cfg` fake demo cfg  
 `_items.cfg` subconfig for `_fake.cfg` that allows you to get weapons via console  
+
+By typing `fe` you execute all these configs (view `_core.cfg`):  
+![image](https://github.com/user-attachments/assets/0e7e201b-b4a9-4857-aca9-070f2a49dbab)  
