@@ -1,5 +1,3 @@
-Helpful detailed guide for those who don't understand mine: https://steamcommunity.com/sharedfiles/filedetails/?id=314801693  
-
 <details>
 <summary> How to open a game console </summary>
 <br>
