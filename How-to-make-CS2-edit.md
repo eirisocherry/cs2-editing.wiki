@@ -67,8 +67,7 @@ Join HLAE support server: https://discord.com/invite/NGp8qhN
 <br>
 
 ### Installation
-1. Download FFMPEG: https://ffmpeg.org/download.html  
-Direct link: https://www.gyan.dev/ffmpeg/builds/ffmpeg-git-full.7z  
+1. Download FFMPEG (direct link): https://www.gyan.dev/ffmpeg/builds/ffmpeg-git-full.7z  
 Extract archive content to `..\HLAE\ffmpeg` like this:  
 ![image](https://github.com/user-attachments/assets/6d36cef5-9f0d-49e9-bf70-c2443f6474cb)  
 
