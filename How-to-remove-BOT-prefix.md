@@ -1,3 +1,5 @@
+# Video tutorial: https://youtu.be/0vJ_7EeRHVI  
+
 <details>
 <summary> How to remove BOT prefix </summary>
 <br>
