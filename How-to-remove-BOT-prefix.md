@@ -21,7 +21,7 @@ Save changes!
 When saving as .vpk, give it any name (i will name it `hide_bot_prefix.vpk`)  
 ![image](https://github.com/user-attachments/assets/420e58cf-a430-494e-8804-4aaf3f9a952e)  
 ![image](https://github.com/user-attachments/assets/e8589fe7-67fd-43a5-8746-bd23ab35d18a)  
-6. Create `overrides` folder in the `\game\csgo` directory and move `hide_bot_prefix.vpk` into it  
+6. Create `overrides` folder in the `\game\csgo` directory and move `hide_bot_prefix.vpk` inside  
 ![image](https://github.com/user-attachments/assets/7332dcb4-5c71-4fc6-a235-a5aea83df9e5)  
 7. Edit `\game\csgo\gameinfo.gi` and add the `Game csgo/overrides/hide_bot_prefix.vpk` line like so:  
 ![image](https://github.com/user-attachments/assets/343883ab-72c0-41cb-ae72-61a0ccc6a70c)  
