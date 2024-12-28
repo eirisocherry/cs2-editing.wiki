@@ -8,7 +8,7 @@
 2. Drag `\game\csgo\pak01_dir.vpk` into the `Source 2 Viewer`  
 3. Extract a correct localization into an empty folder keeping the same hierarchy  
 My game language is English, so I extract `resource/csgo_english.txt` into an empty folder, the final path should look like: `<empty folder>/resource/csgo_english.txt`  
-4. Open extracted `csgo_english.txt`, find `SFUI_bot_decorated_name` and remove BOT prefix like this:  
+4. Open extracted `csgo_english.txt`, find `SFUI_bot_decorated_name` lines and remove BOT prefix like this:  
 ![image](https://github.com/user-attachments/assets/ce735be4-1f1e-4c50-bda4-52df25c9a53c)  
 Save changes!  
 5. Pack the empty folder into .vpk using `Source 2 Viewer` and give it any name (i will rename it to `hide_bot_prefix.vpk`)  
