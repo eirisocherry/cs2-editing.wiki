@@ -1,5 +1,7 @@
 # Video tutorial: https://youtu.be/0vJ_7EeRHVI  
 
+![kf](https://github.com/user-attachments/assets/dfd11d1b-5be1-4399-8198-9ea1511907e5)  
+
 <details>
 <summary> How to remove BOT prefix </summary>
 <br>
