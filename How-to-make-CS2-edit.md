@@ -14,11 +14,21 @@
 <summary> HLAE (editing tool) </summary>
 <br>
 
-### Installation
+<details>
+<summary> >>> Installation </summary>
+<br>
+
 1. Download the latest .zip version: https://github.com/advancedfx/advancedfx/releases/latest
 2. Create an empty `HLAE` folder and extract archive content to it
 
-### Usage
+<br>
+</details>
+
+
+<details>
+<summary> >>> Usage </summary>
+<br>
+
 1. Open HLAE.exe  
 2. Go to: Tools -> Developer -> Custom Loader  
 ![image](https://github.com/user-attachments/assets/4fbfe3a4-baa3-4eb0-aebe-373c2b4ee83b)  
@@ -47,7 +57,14 @@ Environment variables: `USRLOCALCSGO=<PATH_TO_MVM_FOLDER>`
 ### If you get errors
 Join HLAE support server: https://discord.com/invite/NGp8qhN  
 
-### How to update HLAE
+<br>
+</details>
+
+
+<details>
+<summary> >>> How to update HLAE </summary>
+<br>
+
 1. Launch HLAE  
 2. Go to: Help -> Check for updates -> Check now  
 3. Press `Update available!` button, it will redirect you to the https://github.com/advancedfx/advancedfx/releases/latest  
@@ -56,6 +73,9 @@ Join HLAE support server: https://discord.com/invite/NGp8qhN
 5. Close HLAE  
 6. Extract archive content to the 'HLAE' folder you created earlier with replacement  
 ![image](https://github.com/user-attachments/assets/45f68eca-1c3f-4f75-8776-1a0aa20c8d08)  
+
+<br>
+</details>
 
 <br>
 </details>
