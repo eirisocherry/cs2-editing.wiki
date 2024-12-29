@@ -2,8 +2,9 @@
 <summary> Video tutorials </summary>
 <br>
 
-1st part: soon  
-2nd part: soon  
+Showcase: https://www.youtube.com/watch?v=6zw0TgrEIAs  
+1st part (basics, campath etc): ??? (waiting for valve to fix the laggy 3rd person animations)  
+2nd part (depth, ffmpeg etc): ??? (waiting for a good looking depth)  
 
 <br>
 </details>
