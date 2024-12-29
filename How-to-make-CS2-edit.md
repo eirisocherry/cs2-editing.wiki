@@ -3,8 +3,8 @@
 <br>
 
 Showcase: https://www.youtube.com/watch?v=6zw0TgrEIAs  
-1st part (basics, campath etc): ??? (waiting for valve to fix the laggy 3rd person animations)  
-2nd part (reshade, streams): ??? (waiting for a good looking depth)  
+1st part (basics, campath, misc): ??? (waiting for valve to fix the laggy 3rd person animations)  
+2nd part (reshade, streams, scripts): ??? (waiting for a good looking depth)  
 
 <br>
 </details>
