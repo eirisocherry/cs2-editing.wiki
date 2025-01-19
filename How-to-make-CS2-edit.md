@@ -157,9 +157,8 @@ Tutorial: https://www.youtube.com/watch?v=sZ1bdfBcKwM
 <br>
 
 ### Installation
-https://github.com/advancedfx/ReShade_advancedfx/wiki
-
-All you need to do in custom loader is to [Browse ...] `<reshade_folder>\dxgi.dll` and place it below `x64\AfxHookSource2.dll`  
+1. Follow the guide: https://github.com/advancedfx/ReShade_advancedfx/wiki  
+2. In custom loader [Browse ...] `<reshade_folder>\dxgi.dll` and place it below `x64\AfxHookSource2.dll`  
 ![image](https://github.com/user-attachments/assets/f6c9918c-e9d7-42ef-ac2b-2d3e7f443ded)  
 
 <br>
