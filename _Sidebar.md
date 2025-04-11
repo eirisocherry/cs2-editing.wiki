@@ -6,7 +6,8 @@
 * [Configs information](https://github.com/eirisocherry/cs2-editing/wiki/Configs-information)  
 * [Scripting guide](https://github.com/eirisocherry/cs2-editing/wiki/Scripting-guide)  
 * [CS2 sounds](https://github.com/eirisocherry/cs2-editing/wiki/CS2-sounds)  
-* [How to remove BOT prefix](https://github.com/eirisocherry/cs2-editing/wiki/How-to-remove-BOT-prefix)
+* [How to remove BOT prefix in CS2](https://github.com/eirisocherry/cs2-editing/wiki/How-to-remove-BOT-prefix)  
+* [CS2 Killfeed Generator](https://github.com/eirisocherry/cs2-editing/wiki/CS2-Killfeed-Generator)  
 
 # Help
 * [Missing features](https://github.com/eirisocherry/cs2-editing/wiki/Missing-features)  
