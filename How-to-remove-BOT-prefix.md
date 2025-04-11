@@ -38,7 +38,7 @@ Save changes!
 <summary> BOT prefix appeared again, what to do </summary>
 <br>
 
-Each time you verify or update the game, it resets `csgo_enlish.txt` and `gameinfo.gi` files  
+Each time you verify or update the game, it resets `csgo_english.txt` and `gameinfo.gi` files  
 If you want to hide the BOT prefix again, just repeat the tutorial from the beginning  
 
 <br>
