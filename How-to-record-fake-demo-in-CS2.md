@@ -57,7 +57,7 @@ CounterStrikeSharp and MetaMod installation guide: https://docs.cssharp.dev/docs
 Offical guide: https://docs.cssharp.dev/docs/admin-framework/defining-admins.html
 1. Get your steamID (just paste your steam url on this site and it will show your steamID): https://steamid.io/
 2. Create empty `admins.json` file in this directory "...Counter-Strike Global Offensive\game\csgo\addons\counterstrikesharp\configs"
-3. Open `admins.json`, paste the code below and replace `Rikki` and `76561198286085718` with your `<nickname>` and `<steamID>`
+3. Open `admins.json`, paste the code below and replace `Rikki` and `STEAM_0:0:162909995` with your `<nickname>` and `<steamID>`
 ```
 {
 	"Rikki": {
