@@ -79,8 +79,19 @@ Offical guide: https://docs.cssharp.dev/docs/admin-framework/defining-admins.htm
 
 Plugins list: https://www.ghostcap.com/cs2-plugins-list/  
 
+
 <details>
-<summary> >>> Weapon Paints </summary>
+<summary> >>> CS2 Inventory Simulator Plugin (skinchanger, easy to setup) </summary>
+<br>
+
+https://github.com/ianlucas/cs2-inventory-simulator-plugin  
+
+<br>
+</details>
+
+
+<details>
+<summary> >>> Weapon Paints (skinchanger, harder to setup) </summary>
 <br>
 
 ### Installation
@@ -185,24 +196,100 @@ Should look like this:
 <summary> Play with friends </summary>
 <br>
 
+
 <details>
-<summary> >>> Open Ports </summary>
+<summary> >>> Open ports, so friends can join you </summary>
 <br>
 
-You need to open ports, so your friends can join to your LAN server  
-I'll use RadminVPN for that (it's free): https://www.radmin-vpn.com/  
+First of all, you need to open ports, so your friends can join to your LAN server  
+I'll use RadminVPN for that, it's free: https://www.radmin-vpn.com/  
 
 1. Make a network and invite your friends  
 ![image](https://github.com/user-attachments/assets/97c3f90c-795b-42ec-9b8e-523710980b40)  
-2. Add CS2 to firewall exceptions:  
-Run Windows PowerShell as Administrator and run these commands:  
+2. Add CS2 to firewall exceptions (cs2 must be opened)  
+![image](https://github.com/user-attachments/assets/f2d15a6c-c995-4a38-af8e-382c1015e8a9)  
+Once you did it, it should look like this  
+![image](https://github.com/user-attachments/assets/9f7fcb37-08ee-4e70-aa91-cbb9486adc83)  
+3. Disable other VPNs such as AmneziaWG, as they may conflict with RadminVPN  
+(you can always test your VPN compatibility with RadminVPN later)  
+
+<br>
+</details>
+
+
+<details>
+<summary> >>> Local server </summary>
+<br>
+
+1. Type in `exec _core` and `exec _fake` (to force tv_enable 1)  
+2. Join any map you like  
+3. Type in `exec _fake` (useful binds, aliases and match settings)  
+4. Type in `status`, copy the <ip:port> and send it to your friend  
+5. Tell your friend to type `connect <ip:port>` in the console (it will make him join your game)  
+
+<br>
+</details>
+
+
+<details>
+<summary> >>> Dedicated server </summary>
+<br>
+
+### start-cs2server.bat
+Create an empty `start-cs2server.bat` anywhere on pc  
+
+First line: path to the win64 where you cs2.exe is located  
+`cd "D:\Apps\Steam\steamapps\common\Counter-Strike Global Offensive\game\bin\win64"`  
+
+Second line: server launch options  
+`start /wait cs2.exe -dedicated -usercon -console -insecure -dev +game_type 0 +game_mode 1 +sv_logfile 1 -serverlogging +map de_inferno +exec server.cfg`
+> `-dedicated`  
+> `-usercon`  
+> `-console`  
+> `-insecure` disables VAC  
+> `-dev`  
+> `+game_type 0 +game_mode 0`sets a casual mode https://developer.valvesoftware.com/wiki/Counter-Strike:_Global_Offensive/Game_Modes  
+> `+sv_logfile 1`  
+> `-serverlogging`  
+> `+map de_inferno` sets a map
+> `+exec server.cfg` executes server config that you can find at \Counter-Strike Global Offensive\game\csgo\cfg\server.cfg  
+
+### RCON (remote console control)
+You must install the plugin to be able to use `sv_cheats 1` commands through the game console  
+https://github.com/LordFetznschaedl/CS2Rcon  
+
+### Everyday usage
+1. Start the server by opening the `start-cs2server.bat`  
+2. Open the game and join your LAN server  
+3. Type in `exec _fakeserver` and `exec _fakeserver2` in the console  
+> `_fakeserver.cfg` binds and aliases adapted for dedicated server  
+> `_fakeserver2.cfg` server config  
+4. Type in `status`, copy the <ip:port> and send it to your friend  
+5. Tell your friend to type `connect <ip:port>` in the console (it will make him join your game)  
+
+<br>
+</details>
+
+
+<details>
+<summary> >>> Local vs Dedicated server </summary>
+<br>
+
+Local server
+```diff
++ Easy to use  
++ `bot_place` works just fine  
+- Bots drastically decrease perfomance
+- "CS2 Inventory Simulator Plugin" updates your skins only when you rejoin the game (cs2.exe)  
 ```
-New-NetFirewallRule -DisplayName "CS2 Server" -Direction Inbound -LocalPort 27015,27016 -Protocol TCP -Action Allow
-New-NetFirewallRule -DisplayName "CS2 Server" -Direction Inbound -LocalPort 27015,27016 -Protocol UDP -Action Allow
-New-NetFirewallRule -DisplayName "CS2 Server" -Direction Outbound -LocalPort 27015,27016 -Protocol TCP -Action Allow
-New-NetFirewallRule -DisplayName "CS2 Server" -Direction Outbound -LocalPort 27015,27016 -Protocol UDP -Action Allow
+
+Dedicated server
+```diff
++ Bots does not decrease perfomance  
++ "CS2 Inventory Simulator Plugin" imidiatelly updates your skins once you type `!ws` in the chat  
+- Harder to setup  
+- `bot_place` doesn't work  
 ```
-If you’re using a third-party antivirus with a firewall; you’ll need to look into how to open the ports  
 
 <br>
 </details>
@@ -210,3 +297,11 @@ If you’re using a third-party antivirus with a firewall; you’ll need to look
 
 <br>
 </details>
+
+
+
+
+
+
+
+
