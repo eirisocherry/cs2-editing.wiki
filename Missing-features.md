@@ -1,4 +1,4 @@
-### Missing features compared to CSGO (October 19, 2024)
+### Missing features compared to CSGO (May 08, 2025)
 
 **HLAE**  
 - Limited layer system (you can only record the game and depth layer at the same time, there is no layers such as viewmodel, world, particles etc)  
