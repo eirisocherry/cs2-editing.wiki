@@ -223,8 +223,9 @@ Once you did it, it should look like this
 1. Type in `exec _core` and `exec _fake` (to force tv_enable 1)  
 2. Join any map you like  
 3. Type in `exec _fake` (useful binds, aliases and match settings)  
-4. Type in `status`, copy the <ip:port> and send it to your friend  
-5. Tell your friend to type `connect <ip:port>` in the console (it will make him join your game)  
+4. Type in `status`, copy the `ip:port` and send it to your friend (in my case, it's `26.237.183.11:27015`)  
+![image](https://github.com/user-attachments/assets/9e319335-fdf6-4128-bc10-8bee2660105d)  
+5. Tell your friend to type `connect ip:port` in the console, it will make him join your game (in my case, it's `connect 26.237.183.11:27015`)  
 
 <br>
 </details>
@@ -263,8 +264,9 @@ https://github.com/LordFetznschaedl/CS2Rcon
 3. Type in `exec _fakeserver` and `exec _fakeserver2` in the console  
 > `_fakeserver.cfg` binds and aliases adapted for dedicated server  
 > `_fakeserver2.cfg` server config  
-4. Type in `status`, copy the <ip:port> and send it to your friend  
-5. Tell your friend to type `connect <ip:port>` in the console (it will make him join your game)  
+4. Type in `status`, copy the `ip:port` and send it to your friend (in my case, it's `26.237.183.11:27015`)  
+![image](https://github.com/user-attachments/assets/9e319335-fdf6-4128-bc10-8bee2660105d)  
+5. Tell your friend to type `connect ip:port` in the console, it will make him join your game (in my case, it's `connect 26.237.183.11:27015`)  
 
 <br>
 </details>
