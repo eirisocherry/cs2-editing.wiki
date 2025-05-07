@@ -179,3 +179,34 @@ Should look like this:
 
 <br>
 </details>
+
+
+<details>
+<summary> How to play with friends </summary>
+<br>
+
+<details>
+<summary> >>> Open Ports </summary>
+<br>
+
+You need to open ports, so your friends can join to your LAN server  
+I'll use RadminVPN for that (it's free): https://www.radmin-vpn.com/  
+
+1. Make a network and invite your friends  
+![image](https://github.com/user-attachments/assets/97c3f90c-795b-42ec-9b8e-523710980b40)  
+2. Add CS2 to firewall exceptions:  
+Run Windows PowerShell as Administrator and run these commands:  
+```
+New-NetFirewallRule -DisplayName "CS2 Server" -Direction Inbound -LocalPort 27015,27016 -Protocol TCP -Action Allow
+New-NetFirewallRule -DisplayName "CS2 Server" -Direction Inbound -LocalPort 27015,27016 -Protocol UDP -Action Allow
+New-NetFirewallRule -DisplayName "CS2 Server" -Direction Outbound -LocalPort 27015,27016 -Protocol TCP -Action Allow
+New-NetFirewallRule -DisplayName "CS2 Server" -Direction Outbound -LocalPort 27015,27016 -Protocol UDP -Action Allow
+```
+If you’re using a third-party antivirus with a firewall; you’ll need to look into how to open the ports  
+
+<br>
+</details>
+
+
+<br>
+</details>
