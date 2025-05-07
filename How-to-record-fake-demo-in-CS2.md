@@ -118,7 +118,7 @@ Use https://wiki.cs.money to quickly visually overview all the existing skins in
 
 
 <details>
-<summary> How to disable plugins (required to be able to play on VAC secured servers) </summary>
+<summary> Disable plugins (required to be able to play on VAC secured servers) </summary>
 <br>
 
 <details>
@@ -182,7 +182,7 @@ Should look like this:
 
 
 <details>
-<summary> How to play with friends </summary>
+<summary> Play with friends </summary>
 <br>
 
 <details>
