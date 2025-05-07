@@ -235,33 +235,48 @@ Once you did it, it should look like this
 <summary> Dedicated server </summary>
 <br>
 
-### File that starts a CS2 server (start-cs2server.bat)
+Official guide: https://developer.valvesoftware.com/wiki/Counter-Strike_2/Dedicated_Servers  
+
+<details>
+<summary> >>> File that starts a CS2 server (start-cs2server.bat) </summary>
+<br>
+
 Create an empty `start-cs2server.bat` anywhere on pc  
 
 First line: path to the win64 where your cs2.exe is located  
 `cd "D:\Apps\Steam\steamapps\common\Counter-Strike Global Offensive\game\bin\win64"`  
 
 Second line: server launch options  
-`start /wait cs2.exe -dedicated -usercon -console -insecure -dev +game_type 0 +game_mode 1 +sv_logfile 1 -serverlogging +map de_inferno +exec server.cfg`
-> `-dedicated`  
-> `-usercon`  
-> `-console`  
+`start /wait cs2.exe -dedicated -insecure +game_alias casual +sv_logfile 1 +map de_inferno +exec _fakeserverconfig.cfg`  
+> `-dedicated` launches CS2 as dedicated server  
 > `-insecure` disables VAC  
-> `-dev`  
-> `+game_type 0 +game_mode 0`sets a casual mode https://developer.valvesoftware.com/wiki/Counter-Strike:_Global_Offensive/Game_Modes  
-> `+sv_logfile 1`  
-> `-serverlogging`  
+> `+game_alias casual` sets a casual gamemode https://developer.valvesoftware.com/wiki/Counter-Strike:_Global_Offensive/Game_Modes  
+> `+sv_logfile 1` logs server information to \Counter-Strike Global Offensive\game\csgo\logs  
 > `+map de_inferno` sets a map  
-> `+exec server.cfg` executes server config that you can find at \Counter-Strike Global Offensive\game\csgo\cfg\server.cfg  
+> `+exec _fakeserverconfig.cfg` executes server config \Counter-Strike Global Offensive\game\csgo\cfg\server.cfg  
 
 Example:  
 ![image](https://github.com/user-attachments/assets/5b2e5e2b-c90b-4fe6-8284-8290fffc44ba)  
 
-### RCON (remote console control)
+<br>
+</details>
+
+
+<details>
+<summary> >>> RCON (remote console control) </summary>
+<br>
+
 You must install the plugin to be able to use `sv_cheats 1` commands through the game console  
 https://github.com/LordFetznschaedl/CS2Rcon  
 
-### Everyday usage
+<br>
+</details>
+
+
+<details>
+<summary> >>> Everyday usage </summary>
+<br>
+
 1. Start the server by opening the `start-cs2server.bat`  
 2. Open the game and join your LAN server  
 3. Type in `exec _fakeserver` and `exec _fakeserver2` (read the pop-up menu to learn more about the config)  
@@ -271,6 +286,9 @@ https://github.com/LordFetznschaedl/CS2Rcon
 4. Type in `status`, copy the `ip:port` and send it to your friend (in my case, it's `26.237.183.11:27015`)  
 ![image](https://github.com/user-attachments/assets/9e319335-fdf6-4128-bc10-8bee2660105d)  
 5. Tell your friend to type `connect ip:port` in the console, it will make him join your game (in my case, it's `connect 26.237.183.11:27015`)  
+
+<br>
+</details>
 
 <br>
 </details>
