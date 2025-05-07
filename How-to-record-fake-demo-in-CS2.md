@@ -191,14 +191,13 @@ Should look like this:
 <br>
 </details>
 
+#
+
+
+
 
 <details>
-<summary> Play with friends </summary>
-<br>
-
-
-<details>
-<summary> >>> Open ports, so friends can join you </summary>
+<summary> Open ports, so friends can join you </summary>
 <br>
 
 First of all, you need to open ports, so your friends can join to your LAN server  
@@ -218,7 +217,7 @@ Once you did it, it should look like this
 
 
 <details>
-<summary> >>> Local server </summary>
+<summary> Local server </summary>
 <br>
 
 1. Type in `exec _core` and `exec _fake` (to force tv_enable 1)  
@@ -232,7 +231,7 @@ Once you did it, it should look like this
 
 
 <details>
-<summary> >>> Dedicated server </summary>
+<summary> Dedicated server </summary>
 <br>
 
 ### start-cs2server.bat
@@ -272,7 +271,7 @@ https://github.com/LordFetznschaedl/CS2Rcon
 
 
 <details>
-<summary> >>> Local vs Dedicated server </summary>
+<summary> Local vs Dedicated server </summary>
 <br>
 
 Local server
@@ -293,15 +292,3 @@ Dedicated server
 
 <br>
 </details>
-
-
-<br>
-</details>
-
-
-
-
-
-
-
-
