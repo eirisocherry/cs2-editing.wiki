@@ -169,8 +169,85 @@ Tutorial: https://www.youtube.com/watch?v=sZ1bdfBcKwM
 <summary> Streams  </summary>
 <br>
 
+
 <details>
-<summary> >>> How to record depth  </summary>
+<summary> >>> 4k resolution without 4k monitor </summary>
+<br>
+
+### What's the point of setting 4k resolution?
+Junior.fx splits the screen/resolution into 4 pieces:  
+1920x1080 recording outputs two small 960x540 videos (960x540 resolution is way too small)  
+3840x2160 recording outputs two 1920x1080 videos (1920x1080 is good, that's why you need to set your resolution to 4k)  
+
+### NVIDIA
+1. Go to `NVIDIA Control Panel > Manage 3D Settings`  
+Set `DSR - Factors` to `4X`, `DSR - Smoothness` to `0%` and hit [Apply]  
+![image](https://github.com/user-attachments/assets/cf5b3e34-aca2-4558-81f9-f48b0b87d303)  
+
+2. Go to `NVIDIA Control Panel > Change resolution`  
+Find `Dynamic Super Resolution` category and set resolution to 4k (3840x2160)  
+![image](https://github.com/user-attachments/assets/c685cb20-7891-44d5-bf43-3144878970d5)  
+
+3. When you done recording the game, go to `NVIDIA Control Panel > Change resolution`  
+Find `PC` category and choose your native resolution (1920x1080 in my case)  
+![image](https://github.com/user-attachments/assets/ddff291a-43b4-4030-a61c-9e0d05a542b5)  
+
+### AMD
+I don't have AMD, but i know it has similar feature, try searching something like `How to enable AMD Super Resolution` on youtube  
+
+### Once you set 4k resolution in windows
+1. Open HLAE.exe  
+2. Go to: Tools -> Developer -> Custom Loader  
+Multiply your current resolution by 2 (i had -w 1920 -h 1080, 1920x2=3840 1080x2=2160, so i set -w 3840 -h 2160)  
+![image](https://github.com/user-attachments/assets/68c12246-8e11-48bf-8bff-f8fa414b7f52)  
+
+<br>
+</details>
+
+
+<details>
+<summary> >>> Perfect 3D tracking (cam_main.cam) </summary>
+<br>
+
+1. Open _core.cfg and add `camera` stream to your streams preset  
+![image](https://github.com/user-attachments/assets/65062599-f3f7-47c6-a8a3-904441123aa1)  
+Join the demo, type `fe` to activate editing config and do the recording  
+![image](https://github.com/user-attachments/assets/41814561-d47d-4ae4-b8dd-49cce35e0c3f)  
+2. Download HLAE CamIO To AE script: https://github.com/xNWP/HLAE-CamIO-To-AE/releases/latest  
+Install the script by moving `HLAE-CamIO-To-AE-Cam_2_0.jsx` to `C:\Program Files\Adobe\Adobe After Effects CC <version>\Support Files\Scripts\ScriptUI Panels`  
+3. Create a new composition for your recording (composition fps must match recording fps)  
+![image](https://github.com/user-attachments/assets/7bbafe86-296e-444b-b3c2-22b4f7db14b1)  
+4. Go to `Window` and open `HLAE-CamIO-To-AE-Cam_2_0.jsx`  
+![image](https://github.com/user-attachments/assets/41d22338-db19-415e-b36a-d5a0251308f1)  
+Press [Import HLAE CamIO], choose your recorded `cam_main.cam` and click [OK]  
+![image](https://github.com/user-attachments/assets/c73d21bf-0aeb-4460-80a4-fa42aeb97fee)  
+After importing the camera, switch its properties keyframe interpolation from linear to hold (select all keyframes, right click, toggle hold keyframes) otherwise your tracking will be inaccurate  
+![image](https://github.com/user-attachments/assets/04b1d39f-3673-484c-a389-4472c3883d0e)  
+5. Done! Now you can add 3d layers/objects and they will be perfectly tracked  
+
+https://github.com/user-attachments/assets/870abdf7-4395-4111-a443-79b065c77361  
+
+<br>
+</details>
+
+
+<details>
+<summary> >>> Campath auto-save and load (campath.xml) </summary>
+<br>
+
+1. Open _core.cfg and add `campath` stream to your streams preset  
+![image](https://github.com/user-attachments/assets/1b0f94d6-16d2-484c-a85e-f0f3154dadea)  
+2. Create a campath and record a cinematic  
+3. Go to the take folder  
+4. Copy `campath.xml` and paste it to the game folder `..\Counter-Strike Global Offensive\game\bin\win64`  
+5. Load the campath by typing `mirv_campath load campath.xml`  
+
+<br>
+</details>
+
+
+<details>
+<summary> >>> [Outdated] How to record depth  </summary>
 <br>
 
 1. Install reshade
@@ -195,7 +272,7 @@ Place `junior.fx` to `<reshade_folder>\reshade-shaders\Shaders`
 
 
 <details>
-<summary> >>> High precision depth </summary>
+<summary> >>> [Outdated] High precision depth </summary>
 <br>
 
 ### How to record high precision depth
@@ -239,84 +316,6 @@ return vec3(val);
 <br>
 </details>
 
-
-
-<details>
-<summary> >>> 4k resolution without 4k monitor </summary>
-<br>
-
-### What's the point of setting 4k resolution?
-Junior.fx splits the screen/resolution into 4 pieces:  
-1920x1080 recording outputs two small 960x540 videos (960x540 resolution is way too small)  
-3840x2160 recording outputs two 1920x1080 videos (1920x1080 is good, that's why you need to set your resolution to 4k)  
-
-### NVIDIA
-1. Go to `NVIDIA Control Panel > Manage 3D Settings`  
-Set `DSR - Factors` to `4X`, `DSR - Smoothness` to `0%` and hit [Apply]  
-![image](https://github.com/user-attachments/assets/cf5b3e34-aca2-4558-81f9-f48b0b87d303)  
-
-2. Go to `NVIDIA Control Panel > Change resolution`  
-Find `Dynamic Super Resolution` category and set resolution to 4k (3840x2160)  
-![image](https://github.com/user-attachments/assets/c685cb20-7891-44d5-bf43-3144878970d5)  
-
-3. When you done recording the game, go to `NVIDIA Control Panel > Change resolution`  
-Find `PC` category and choose your native resolution (1920x1080 in my case)  
-![image](https://github.com/user-attachments/assets/ddff291a-43b4-4030-a61c-9e0d05a542b5)  
-
-### AMD
-I don't have AMD, but i know it has similar feature, try searching something like `How to enable AMD Super Resolution` on youtube  
-
-### Once you set 4k resolution in windows
-1. Open HLAE.exe  
-2. Go to: Tools -> Developer -> Custom Loader  
-Multiply your current resolution by 2 (i had -w 1920 -h 1080, 1920x2=3840 1080x2=2160, so i set -w 3840 -h 2160)  
-![image](https://github.com/user-attachments/assets/68c12246-8e11-48bf-8bff-f8fa414b7f52)  
-
-<br>
-</details>
-
-
-
-<details>
-<summary> >>> Perfect 3D tracking (cam_main.cam) </summary>
-<br>
-
-1. Open _core.cfg and add `camera` stream to your streams preset  
-![image](https://github.com/user-attachments/assets/65062599-f3f7-47c6-a8a3-904441123aa1)  
-Join the demo, type `fe` to activate editing config and do the recording  
-![image](https://github.com/user-attachments/assets/41814561-d47d-4ae4-b8dd-49cce35e0c3f)  
-2. Download HLAE CamIO To AE script: https://github.com/xNWP/HLAE-CamIO-To-AE/releases/latest  
-Install the script by moving `HLAE-CamIO-To-AE-Cam_2_0.jsx` to `C:\Program Files\Adobe\Adobe After Effects CC <version>\Support Files\Scripts\ScriptUI Panels`  
-3. Create a new composition for your recording (composition fps must match recording fps)  
-![image](https://github.com/user-attachments/assets/7bbafe86-296e-444b-b3c2-22b4f7db14b1)  
-4. Go to `Window` and open `HLAE-CamIO-To-AE-Cam_2_0.jsx`  
-![image](https://github.com/user-attachments/assets/41d22338-db19-415e-b36a-d5a0251308f1)  
-Press [Import HLAE CamIO], choose your recorded `cam_main.cam` and click [OK]  
-![image](https://github.com/user-attachments/assets/c73d21bf-0aeb-4460-80a4-fa42aeb97fee)  
-After importing the camera, switch its properties keyframe interpolation from linear to hold (select all keyframes, right click, toggle hold keyframes) otherwise your tracking will be inaccurate  
-![image](https://github.com/user-attachments/assets/04b1d39f-3673-484c-a389-4472c3883d0e)  
-5. Done! Now you can add 3d layers/objects and they will be perfectly tracked  
-
-https://github.com/user-attachments/assets/870abdf7-4395-4111-a443-79b065c77361  
-
-<br>
-</details>
-
-
-
-<details>
-<summary> >>> Campath auto-save and load (campath.xml) </summary>
-<br>
-
-1. Open _core.cfg and add `campath` stream to your streams preset  
-![image](https://github.com/user-attachments/assets/1b0f94d6-16d2-484c-a85e-f0f3154dadea)  
-2. Create a campath and record a cinematic  
-3. Go to the take folder  
-4. Copy `campath.xml` and paste it to the game folder `..\Counter-Strike Global Offensive\game\bin\win64`  
-5. Load the campath by typing `mirv_campath load campath.xml`  
-
-<br>
-</details>
 
 <br>
 </details>
