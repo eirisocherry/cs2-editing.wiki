@@ -283,7 +283,7 @@ https://github.com/LordFetznschaedl/CS2Rcon
 > `_fakeserver2.cfg` executes _fakeserver3.cfg on server side using rcon  
 > `_fakeserver3.cfg` server config  
 4. Type in `status`, copy the `ip:port` and send it to your friend (in my case, it's `26.237.183.11:27015`)  
-![image](https://github.com/user-attachments/assets/9e319335-fdf6-4128-bc10-8bee2660105d)  
+![image](https://github.com/user-attachments/assets/19f2377a-654b-49b4-9f57-3e31d05c266f)  
 5. Tell your friend to type `connect ip:port` in the console, it will make him join your game (in my case, it's `connect 26.237.183.11:27015`)  
 
 <br>
