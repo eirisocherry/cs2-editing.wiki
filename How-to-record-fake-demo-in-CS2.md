@@ -277,17 +277,37 @@ https://github.com/LordFetznschaedl/CS2Rcon
 <br>
 
 1. Start the server by opening the `start-cs2server.bat`  
-2. Open the game and join your LAN server  
-3. Type in `exec _fakeserver` and `exec _fakeserver2` (read the pop-up menu to learn more about the config)  
+2. Open the game and type `exec _core` and `reset` in the console  
+3. Join your LAN server  
+![image](https://github.com/user-attachments/assets/096bc132-c01f-4c0f-b7d6-dcbef962d228)  
+![image](https://github.com/user-attachments/assets/4deaf2c5-2695-4f9f-bb29-f3caf3b5f360)  
+4. Type in `exec _fakeserver` and `exec _fakeserver2` (read the pop-up menu to learn more about the config)  
 > `_fakeserver.cfg` binds and aliases adapted for dedicated server  
 > `_fakeserver2.cfg` executes _fakeserver3.cfg on server side using rcon  
 > `_fakeserver3.cfg` server config  
-4. Type in `status`, copy the `ip:port` and send it to your friend (in my case, it's `26.237.183.11:27015`)  
+5. Type in `status`, copy the `ip:port` and send it to your friend (in my case, it's `26.237.183.11:27015`)  
 ![image](https://github.com/user-attachments/assets/19f2377a-654b-49b4-9f57-3e31d05c266f)  
-5. Tell your friend to type `connect ip:port` in the console, it will make him join your game (in my case, it's `connect 26.237.183.11:27015`)  
+6. Tell your friend to type `connect ip:port` in the console, it will make him join your game (in my case, it's `connect 26.237.183.11:27015`)  
 
 <br>
 </details>
+
+
+<details>
+<summary> >>> Workshop map </summary>
+<br>
+
+1. Get the id of the workshop map you wanna play on  
+![image](https://github.com/user-attachments/assets/b47298bd-f4e9-4d39-8dfc-942fd678bd13)  
+![image](https://github.com/user-attachments/assets/ad921023-9eaa-496d-ac4d-073c2d8b652f)  
+2. Type `!rcon host_workshop_map <id>` in the chat (in my case: `!rcon host_workshop_map 3231465363`)  
+After this CS2 will start downloading the map from workshop to `\Counter-Strike Global Offensive\game\bin\win64\steamapps\workshop\content\730\`  
+Once downloading is finished, the map will be changed  
+
+<br>
+</details>
+
+
 
 <br>
 </details>
