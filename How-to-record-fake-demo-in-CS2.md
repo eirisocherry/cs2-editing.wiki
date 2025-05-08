@@ -297,11 +297,14 @@ https://github.com/LordFetznschaedl/CS2Rcon
 <summary> >>> Workshop map </summary>
 <br>
 
-1. Get the id of the workshop map you wanna play on  
+1. Get an id of a workshop map you wanna play on  
+
 ![image](https://github.com/user-attachments/assets/b47298bd-f4e9-4d39-8dfc-942fd678bd13)  
+
 ![image](https://github.com/user-attachments/assets/ad921023-9eaa-496d-ac4d-073c2d8b652f)  
+
 2. Type `!rcon host_workshop_map <id>` in the chat (in my case: `!rcon host_workshop_map 3231465363`)  
-After this CS2 will start downloading the map from workshop to `\Counter-Strike Global Offensive\game\bin\win64\steamapps\workshop\content\730\`  
+It will start downloading the map from workshop to `\Counter-Strike Global Offensive\game\bin\win64\steamapps\workshop\content\730\`  
 Once downloading is finished, the map will be changed  
 
 <br>
