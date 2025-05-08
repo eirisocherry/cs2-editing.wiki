@@ -223,9 +223,9 @@ Once you did it, it should look like this
 1. Type `exec _core`, `reset` and `fake` in the console  
 2. Join any map you like  
 3. Type in `fake` or press [F1] (read the pop-up menu to learn more about the config)  
-4. Type in `status`, copy the `ip:port` and send it to your friend (in my case, it's `26.237.183.11:27015`)  
+4. Type in `status`, copy the `ip:port` and send it to your friend (ex: `26.237.183.11:27015`)  
 ![image](https://github.com/user-attachments/assets/9e319335-fdf6-4128-bc10-8bee2660105d)  
-5. Tell your friend to type `connect ip:port` in the console, it will make him join your game (in my case, it's `connect 26.237.183.11:27015`)  
+5. Tell your friend to type `connect ip:port` in the console, it will make him join your game (ex: `connect 26.237.183.11:27015`)  
 
 <br>
 </details>
@@ -285,9 +285,9 @@ https://github.com/LordFetznschaedl/CS2Rcon
 > `_fakeserver.cfg` binds and aliases adapted for dedicated server  
 > `_fakeserver2.cfg` executes _fakeserver3.cfg on server side using rcon  
 > `_fakeserver3.cfg` server config  
-5. Type in `status`, copy the `ip:port` and send it to your friend (in my case, it's `26.237.183.11:27015`)  
+5. Type in `status`, copy the `ip:port` and send it to your friend (ex: `26.237.183.11:27015`)  
 ![image](https://github.com/user-attachments/assets/19f2377a-654b-49b4-9f57-3e31d05c266f)  
-6. Tell your friend to type `connect ip:port` in the console, it will make him join your game (in my case, it's `connect 26.237.183.11:27015`)  
+6. Tell your friend to type `connect ip:port` in the console, it will make him join your game (ex: `connect 26.237.183.11:27015`)  
 
 <br>
 </details>
@@ -303,7 +303,7 @@ https://github.com/LordFetznschaedl/CS2Rcon
 
 ![image](https://github.com/user-attachments/assets/ad921023-9eaa-496d-ac4d-073c2d8b652f)  
 
-2. Type `!rcon host_workshop_map <id>` in the chat (in my case: `!rcon host_workshop_map 3231465363`)  
+2. Type `!rcon host_workshop_map <id>` in the chat (ex: `!rcon host_workshop_map 3231465363`)  
 It will start downloading the map from workshop to `\Counter-Strike Global Offensive\game\bin\win64\steamapps\workshop\content\730\`  
 Once downloading is finished, the map will be changed  
 
