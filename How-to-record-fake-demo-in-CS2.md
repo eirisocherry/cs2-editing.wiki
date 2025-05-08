@@ -247,13 +247,13 @@ First line: path to the win64 where your cs2.exe is located
 `cd "D:\Apps\Steam\steamapps\common\Counter-Strike Global Offensive\game\bin\win64"`  
 
 Second line: server launch options  
-`start /wait cs2.exe -dedicated -insecure +game_alias casual +sv_logfile 1 +map de_inferno +exec _fakeserverconfig.cfg`  
+`start /wait cs2.exe -dedicated -insecure +game_alias casual +sv_logfile 1 +map de_inferno +exec _fakeserver3.cfg`  
 > `-dedicated` launches CS2 as dedicated server  
 > `-insecure` disables VAC  
 > `+game_alias casual` sets a casual gamemode https://developer.valvesoftware.com/wiki/Counter-Strike:_Global_Offensive/Game_Modes  
 > `+sv_logfile 1` logs server information to \Counter-Strike Global Offensive\game\csgo\logs  
 > `+map de_inferno` sets a map  
-> `+exec _fakeserverconfig.cfg` executes server config \Counter-Strike Global Offensive\game\csgo\cfg\server.cfg  
+> `+exec _fakeserver3.cfg` executes server config  
 
 Example:  
 ![image](https://github.com/user-attachments/assets/5b2e5e2b-c90b-4fe6-8284-8290fffc44ba)  
@@ -281,8 +281,8 @@ https://github.com/LordFetznschaedl/CS2Rcon
 2. Open the game and join your LAN server  
 3. Type in `exec _fakeserver` and `exec _fakeserver2` (read the pop-up menu to learn more about the config)  
 > `_fakeserver.cfg` binds and aliases adapted for dedicated server  
-> `_fakeserver2.cfg` executes server config on server side via rcon  
-> `_fakeserverconfig.cfg` server config  
+> `_fakeserver2.cfg` executes _fakeserver3.cfg on server side using rcon  
+> `_fakeserver3.cfg` server config  
 4. Type in `status`, copy the `ip:port` and send it to your friend (in my case, it's `26.237.183.11:27015`)  
 ![image](https://github.com/user-attachments/assets/9e319335-fdf6-4128-bc10-8bee2660105d)  
 5. Tell your friend to type `connect ip:port` in the console, it will make him join your game (in my case, it's `connect 26.237.183.11:27015`)  
