@@ -247,11 +247,10 @@ First line: path to the win64 where your cs2.exe is located
 `cd "D:\Apps\Steam\steamapps\common\Counter-Strike Global Offensive\game\bin\win64"`  
 
 Second line: server launch options  
-`start /wait cs2.exe -dedicated -insecure +game_alias casual +sv_logfile 1 +map de_inferno +exec _fakeserver3.cfg`  
+`start /wait cs2.exe -dedicated -insecure +game_alias casual +map de_inferno +exec _fakeserver3.cfg`  
 > `-dedicated` launches CS2 as dedicated server  
 > `-insecure` disables VAC  
 > `+game_alias casual` sets a casual gamemode https://developer.valvesoftware.com/wiki/Counter-Strike:_Global_Offensive/Game_Modes  
-> `+sv_logfile 1` logs server information to \Counter-Strike Global Offensive\game\csgo\logs  
 > `+map de_inferno` sets a map  
 > `+exec _fakeserver3.cfg` executes server config  
 
