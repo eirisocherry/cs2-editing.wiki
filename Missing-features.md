@@ -2,7 +2,7 @@
 
 **HLAE**  
 - Limited layer system (you can only record the game and depth layer at the same time, there is no layers such as viewmodel, world, particles etc)  
-- You can't disable white screen, flashbang creates, in demos  
+- To disable flashbang overlay: `mirv_noflash 1`  
 - No mirv_calcs (you can't lock camera to a weapon)  
 but seems like it will be implemented someday: https://github.com/advancedfx/advancedfx/issues/873  
 - mirv_aim is not released, but you can try the beta: https://github.com/advancedfx/advancedfx/issues/976  
