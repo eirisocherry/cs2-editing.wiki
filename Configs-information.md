@@ -11,6 +11,8 @@ By typing `fe` you execute all these configs (view `_core.cfg`):
 ![image](https://github.com/user-attachments/assets/0e7e201b-b4a9-4857-aca9-070f2a49dbab)  
 
 ### Fake demo configs
-`_fake.cfg` fake demo cfg  
+`_fake.cfg` fake demo cfg for a local server  
+`_fakeserver.cfg` fake demo cfg for a dedicated server  
 `_items.cfg` allows you to get weapons via console  
+
 
