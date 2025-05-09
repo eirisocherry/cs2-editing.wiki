@@ -83,7 +83,7 @@ Plugins list: https://www.ghostcap.com/cs2-plugins-list/
 
 
 <details>
-<summary> >>> CS2 Inventory Simulator Plugin (skinchanger, easy to setup) </summary>
+<summary> >>> CS2 Inventory Simulator Plugin (skin changer, easy to setup) </summary>
 <br>
 
 ### Download
@@ -107,7 +107,7 @@ If you want to use a custom graffity, get close to the wall and type `!spray` in
 
 
 <details>
-<summary> >>> Weapon Paints (skinchanger, harder to setup) </summary>
+<summary> >>> Weapon Paints (skin changer, harder to setup) </summary>
 <br>
 
 ### Installation
