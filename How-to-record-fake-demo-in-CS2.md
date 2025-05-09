@@ -133,7 +133,7 @@ Join the game and type one of the following commands in the chat (not in the con
 `!gloves`  
 `!agents`  
 
-Use https://wiki.cs.money to quickly visually overview all the existing skins in the game  
+Use https://wiki.cs.money to quickly visually overview all existing skins in the game  
 > If new skins have been released and you wanna try them out, check if the plugin got a new version and simply repeat the installing process  
 > Of course, new plugin releases will be delayed, don't expect the developer to update them right after the cs2 update  
 
