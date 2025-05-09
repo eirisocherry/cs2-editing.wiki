@@ -55,7 +55,7 @@ Workshop maps can be found here:
 ### Download
 CounterStrikeSharp and MetaMod installation guide: https://docs.cssharp.dev/docs/guides/getting-started.html  
 
-### Grant your account admin perms or plugins won't work
+### Grant your account admin perms, otherwise some plugins won't work
 Offical guide: https://docs.cssharp.dev/docs/admin-framework/defining-admins.html
 1. Get your steamID (just paste your steam url on this site and it will show your steamID): https://steamid.io/
 2. Create empty `admins.json` file in this directory "...Counter-Strike Global Offensive\game\csgo\addons\counterstrikesharp\configs"
