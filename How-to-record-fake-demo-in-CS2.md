@@ -194,7 +194,7 @@ C) If you didn't get an error, but plugins still don't work, check for their upd
 <br>
 
 Plugins may stop working in the following cases:  
-1. You accidentally launched the game with enabled plugins without `-insecure`, that triggered the game to verify its files  
+1. You accidentally launched the game with enabled plugins without `-insecure` that triggered the game to verify its files  
 2. You manually verified game files  
 3. CS2 received a new update  
 
