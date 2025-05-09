@@ -247,7 +247,7 @@ https://github.com/user-attachments/assets/870abdf7-4395-4111-a443-79b065c77361
 
 
 <details>
-<summary> >>> [Outdated] How to record depth  </summary>
+<summary> >>> [Outdated] How to record depth using (Reshade)  </summary>
 <br>
 
 1. Install reshade
@@ -272,7 +272,7 @@ Place `junior.fx` to `<reshade_folder>\reshade-shaders\Shaders`
 
 
 <details>
-<summary> >>> [Outdated] High precision depth </summary>
+<summary> >>> [Outdated] High precision depth (Reshade) </summary>
 <br>
 
 ### How to record high precision depth
