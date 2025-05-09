@@ -9,10 +9,12 @@
 
 ### Launch options
 `-insecure -console -language english`  
+
 > `-insecure` disables VAC  
 > `-console` enables console  
 > `-language english` sets game language to english  
-![image](https://github.com/user-attachments/assets/a9cf730e-2680-4c60-879e-b6f36be25d0c)  
+>  
+>![image](https://github.com/user-attachments/assets/a9cf730e-2680-4c60-879e-b6f36be25d0c)  
 
 
 ### Usage
