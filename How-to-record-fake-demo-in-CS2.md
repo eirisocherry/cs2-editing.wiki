@@ -86,7 +86,17 @@ Plugins list: https://www.ghostcap.com/cs2-plugins-list/
 <summary> >>> CS2 Inventory Simulator Plugin (skinchanger, easy to setup) </summary>
 <br>
 
+### Download
 https://github.com/ianlucas/cs2-inventory-simulator-plugin  
+
+### Usage
+1. Sign in https://inventory.cstrike.app/ with a steam account you play on, craft any skins you like and equip them:  
+![image](https://github.com/user-attachments/assets/48637768-773c-4655-bd78-61775903df95)  
+2. Depends on what server do you use:  
+a) Local server: rejoin the game (close cs2.exe and open it again) to apply the skins from the site  
+b) Dedicated server: type `!ws` in a chat to apply the skins from the site  
+
+If you want to use a custom graffity, get close to the wall and type `!spray` in a chat  
 
 <br>
 </details>
@@ -269,6 +279,10 @@ Example:
 
 You must install the plugin to be able to use `sv_cheats 1` commands through the game console  
 https://github.com/LordFetznschaedl/CS2Rcon  
+
+After installing the plugin, give yourself access to RCON:  
+Edit `Counter-Strike Global Offensive\game\csgo\addons\counterstrikesharp\configs\admins.json`  
+and add `"@css/rcon"` flag to your account  
 
 <br>
 </details>
