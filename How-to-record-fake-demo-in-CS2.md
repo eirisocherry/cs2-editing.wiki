@@ -153,12 +153,13 @@ Use https://wiki.cs.money to quickly visually overview all existing skins in the
 <summary> >>> How to disable plugins (in case you want to play on VAC secured servers) </summary>
 <br>
 
-1. Go to: `..\Counter-Strike Global Offensive\game\csgo` 
-2. Rename `addons` folder to `xaddons`  
-3. Remove `-insecure` option from launch options to be able to join VAC secured servers:  
-`-console -language english`  
+1. Edit `Counter-Strike Global Offensive\game\csgo\gameinfo.gi` and remove `Game csgo/addons/metamod` line  
+![image](https://github.com/user-attachments/assets/a504bf07-b7d9-4bee-a13f-cc18a42090e7)  
+2. Remove `-insecure` option from launch options to be able to join VAC secured servers  
 ![image](https://github.com/user-attachments/assets/617d1927-589f-4696-817a-c5deb39fcf96)  
-4. Join the game and type `exec _reset` in the console to reset the game settings  
+3. Join the game and type `exec _reset` in the console to reset the game settings  
+4. If it didn't work, verify game files  
+![image](https://github.com/user-attachments/assets/1e3d6d61-be11-41ac-9a6b-6e10351477fb)  
 
 <br>
 </details>
@@ -169,20 +170,16 @@ Use https://wiki.cs.money to quickly visually overview all existing skins in the
 <summary> >>> How to enable plugins (in case you want to record a fake demo with plugins) </summary>
 <br>
 
-1. Go to: `..\Counter-Strike Global Offensive\game\csgo`  
-2. Rename `xaddons` folder to `addons`  
-3. Add `-insecure` option to launch options (otherwise plugins won't work):  
-`-insecure -console -language english`  
+1. Edit `Counter-Strike Global Offensive\game\csgo\gameinfo.gi` and add `Game csgo/addons/metamod` line  
+![image](https://github.com/user-attachments/assets/30121aa1-6058-401f-b30c-d8b0b66bb228)  
+2. Add `-insecure` option to launch options (otherwise plugins won't work)  
 ![image](https://github.com/user-attachments/assets/a9cf730e-2680-4c60-879e-b6f36be25d0c)  
-4. Join the game and type in `meta list` to make sure plugins are enabled  
+3. Join the game and type in `meta list` to make sure plugins are enabled  
 A) If no errors, you can start using fake cfg:  
 ![image](https://github.com/user-attachments/assets/97ac0416-4e67-46b7-8b88-2e36fdaa1469)  
-- Type `exec _core`, `reset` and `fake` in the console  
-- Join a map  
-- Type `fake` or press `[F1]` to enable custom gamemode  
 B) If you got an error then try reinstalling CounterStrikeSharp and MetaMod  
 ![image](https://github.com/user-attachments/assets/813aa00d-2d78-436a-bc18-48ba0f18c9fc)  
-C) If you didn't get an error, but your plugins are not working, try reinstalling them  
+C) If you didn't get an error, but plugins still don't work, check for their updates (it may take a several days for plugin devs to fix them, so they work on a new cs2 version)  
 
 <br>
 </details>
