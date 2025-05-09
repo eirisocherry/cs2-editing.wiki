@@ -158,7 +158,7 @@ Use https://wiki.cs.money to quickly visually overview all existing skins in the
 2. Remove `-insecure` option from launch options to be able to join VAC secured servers  
 ![image](https://github.com/user-attachments/assets/617d1927-589f-4696-817a-c5deb39fcf96)  
 3. Join the game and type `exec _reset` in the console to reset the game settings  
-4. If it didn't work, verify game files  
+4. If you still can't access VAC secured servers, then verify game files  
 ![image](https://github.com/user-attachments/assets/1e3d6d61-be11-41ac-9a6b-6e10351477fb)  
 
 <br>
