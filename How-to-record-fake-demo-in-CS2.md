@@ -90,7 +90,8 @@ Plugins list: https://www.ghostcap.com/cs2-plugins-list/
 https://github.com/ianlucas/cs2-inventory-simulator-plugin  
 
 ### Installation
-Simply extract `addons` folder to `..\Counter-Strike Global Offensive\game\csgo`  
+1. Extract `addons` folder to `..\Counter-Strike Global Offensive\game\csgo`  
+2. Edit `..\Counter-Strike Global Offensive\game\csgo\addons\counterstrikesharp\configs\core.json` and set `FollowCS2ServerGuidelines` to `false`  
 
 ### Usage
 1. Sign in https://inventory.cstrike.app/ with a steam account you play on, craft any skins you like and equip them:  
@@ -113,7 +114,7 @@ If you want to use a custom graffity, get close to the wall and type `!spray` in
 1. Download `WeaponPaints.zip`: https://github.com/Nereziel/cs2-WeaponPaints  
 Extract `gamedata` folder to `..\Counter-Strike Global Offensive\game\csgo\addons\counterstrikesharp`  
 Extract `WeaponPaints` folder to `..\Counter-Strike Global Offensive\game\csgo\addons\counterstrikesharp\plugins`  
-2. Edit `..\Counter-Strike Global Offensive\game\csgo\addons\counterstrikesharp\configs\core.json` and set `FollowCS2ServerGuidelines` to `false`
+2. Edit `..\Counter-Strike Global Offensive\game\csgo\addons\counterstrikesharp\configs\core.json` and set `FollowCS2ServerGuidelines` to `false`  
 3. Generate MySQL database: https://www.freesqldatabase.com  or https://www.freemysqlhosting.net  
 4. Join any CS2 map to generate `WeaponPaints.json` file and leave the game  
 5. Edit `..\Counter-Strike Global Offensive\game\csgo\addons\counterstrikesharp\configs\plugins\WeaponPaints\WeaponPaints.json`, paste your database info  and set `CmdRefreshCooldownSeconds` to `1`, so you will be able to change skins every second  
