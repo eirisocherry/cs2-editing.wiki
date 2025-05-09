@@ -89,6 +89,9 @@ Plugins list: https://www.ghostcap.com/cs2-plugins-list/
 ### Download
 https://github.com/ianlucas/cs2-inventory-simulator-plugin  
 
+### Installation
+Simply extract `addons` folder to `..\Counter-Strike Global Offensive\game\csgo`  
+
 ### Usage
 1. Sign in https://inventory.cstrike.app/ with a steam account you play on, craft any skins you like and equip them:  
 ![image](https://github.com/user-attachments/assets/48637768-773c-4655-bd78-61775903df95)  
