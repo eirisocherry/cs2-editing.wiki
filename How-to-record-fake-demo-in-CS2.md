@@ -282,7 +282,8 @@ https://github.com/LordFetznschaedl/CS2Rcon
 
 After installing the plugin, give yourself access to RCON:  
 Edit `Counter-Strike Global Offensive\game\csgo\addons\counterstrikesharp\configs\admins.json`  
-and add `"@css/rcon"` flag to your account  
+and add `"@css/rcon"` flag to your account:  
+![image](https://github.com/user-attachments/assets/6c4a9cbb-4cb0-41d5-b531-b9724208a787)  
 
 <br>
 </details>
