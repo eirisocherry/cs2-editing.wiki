@@ -175,7 +175,7 @@ Use https://wiki.cs.money to quickly visually overview all existing skins in the
 2. Add `-insecure` option to launch options (otherwise plugins won't work)  
 ![image](https://github.com/user-attachments/assets/a9cf730e-2680-4c60-879e-b6f36be25d0c)  
 3. Join the game and type in `meta list` to make sure plugins are enabled  
-A) If no errors, you can start using fake cfg:  
+A) If no errors, you can start using fake cfg  
 ![image](https://github.com/user-attachments/assets/97ac0416-4e67-46b7-8b88-2e36fdaa1469)  
 B) If you got an error then try reinstalling CounterStrikeSharp and MetaMod  
 ![image](https://github.com/user-attachments/assets/813aa00d-2d78-436a-bc18-48ba0f18c9fc)  
