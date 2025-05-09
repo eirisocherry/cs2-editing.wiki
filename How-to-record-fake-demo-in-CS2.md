@@ -170,31 +170,31 @@ C) If you didn't get an error, but your plugins are not working, try reinstallin
 <br>
 </details>
 
+<br>
+</details>
+
 
 
 <details>
-<summary> >>> My plugins still don't work </summary>
+<summary> Plugins stopped working </summary>
 <br>
 
-In case you accidentally launched the game with enabled plugins and without `-insecure` and the game automatically verified its files  
-Or you manually verified game files  
+Plugins may stop working in the following cases:  
+1. You accidentally launched the game with enabled plugins and without `-insecure` and the game automatically verified its files  
+2. You manually verified game files  
+3. CS2 received a new update  
 
-1. Open `..\Counter-Strike Global Offensive\game\csgo\gameinfo.gi`
+To fix the plugins:  
+1. Open `..\Counter-Strike Global Offensive\game\csgo\gameinfo.gi`  
 2. Create a new line underneath `Game_LowViolence csgo_lv` and add `Game csgo/addons/metamod`  
-Should look like this:  
-![image](https://github.com/user-attachments/assets/0991f468-8c0a-4834-8fbc-992393805a72)  
-3. Enable/disable plugins  
 
-<br>
-</details>
+![image](https://github.com/user-attachments/assets/0991f468-8c0a-4834-8fbc-992393805a72)  
+3. If plugins still don't work, check for their updates (it may take a several days for plugin devs to fix them, so they work on a new cs2 version)  
 
 <br>
 </details>
 
 #
-
-
-
 
 <details>
 <summary> Open ports, so friends can join you </summary>
