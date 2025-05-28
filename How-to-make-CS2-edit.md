@@ -88,7 +88,7 @@ Join HLAE support server: https://discord.com/invite/NGp8qhN
 <br>
 
 ### Installation
-1. Download FFMPEG (ffmpeg-<version>-full_build.zip): https://github.com/GyanD/codexffmpeg/releases  
+1. Download FFMPEG (`ffmpeg-<version>-full_build.zip`): https://github.com/GyanD/codexffmpeg/releases  
 Extract archive content to `..\HLAE\ffmpeg` like this:  
 ![image](https://github.com/user-attachments/assets/6d36cef5-9f0d-49e9-bf70-c2443f6474cb)  
 
