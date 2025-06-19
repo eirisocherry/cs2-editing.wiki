@@ -41,7 +41,7 @@ Launch options: `-insecure -console -language english -afxDisableSteamStorage -s
 > `-insecure` disables VAC  
 > `-console` enables console  
 > `-language english` sets game language to english  
-> `-afxDisableSteamStorage` disables steam cloud sync  
+> `-afxDisableSteamStorage` disables Steam cloud storage, to prevent your normal config settings getting overwritten when using a custom config folder for `HLAE` with the `USRLOCALCSGO` environment variable  
 > `-sw` windowed mode  
 > `-w 1920 -h 1080` resolution (resolution sides must have even numbers or you will have problems with recording)  
 
