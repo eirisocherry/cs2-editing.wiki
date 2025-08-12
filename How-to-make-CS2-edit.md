@@ -123,6 +123,21 @@ Demos folder: `..\Counter-Strike Global Offensive\game\csgo`
 4. Activate editing config by typing `fe`  
 5. Read the pop-up menu to learn more about the config  
 
+### Usage for CS2 versions after July 29 2025 (this patch broke configs on workshop maps)
+1. Join the game  
+2. Type `exec _core` and `reset` in the console  
+3. Play a demo `playdemo <demo_name>`  
+Demos folder: `..\Counter-Strike Global Offensive\game\csgo`  
+4. Activate editing config by typing these commands one by one
+```
+exec_async _ffmpeg
+exec_async _streams
+exec_async _core
+exec_async _editing
+exec_async _editinginfo
+```
+5. Read the pop-up menu to learn more about the config  
+
 ### Optional
 Notepad++ (handy notepad): https://notepad-plus-plus.org/downloads/  
 
