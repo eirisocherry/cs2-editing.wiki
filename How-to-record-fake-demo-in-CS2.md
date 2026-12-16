@@ -271,7 +271,7 @@ Second line: server launch options
 > `+exec _fakeserver3.cfg` executes server config  
 
 Example:  
-![image](https://github.com/user-attachments/assets/5b2e5e2b-c90b-4fe6-8284-8290fffc44ba)  
+<img width="836" height="51" alt="image" src="https://github.com/user-attachments/assets/f600c362-9509-4a08-857a-7f05052c956d" />  
 
 <br>
 </details>
