@@ -260,7 +260,7 @@ Official guide: https://developer.valvesoftware.com/wiki/Counter-Strike_2/Dedica
 Create an empty `start-cs2server.bat` anywhere on pc  
 
 First line: path to the win64 where your cs2.exe is located  
-`cd "D:\Apps\Steam\steamapps\common\Counter-Strike Global Offensive\game\bin\win64"`  
+`cd /d "D:\Apps\Steam\steamapps\common\Counter-Strike Global Offensive\game\bin\win64"`  
 
 Second line: server launch options  
 `start /wait cs2.exe -dedicated -insecure +game_alias casual +map de_inferno +exec _fakeserver3.cfg`  
