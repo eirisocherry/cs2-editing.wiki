@@ -24,13 +24,6 @@
 4. Type `fake` or press `[F1]` to enable custom gamemode  
 5. Read the pop-up menu to learn more about the config  
 
-### Usage for CS2 versions after July 29 2025 (this patch broke configs on workshop maps)
-1. Join the game  
-2. Type `exec _core`, `reset` and `fake` in the console  
-3. Join a map  
-4. Type `exec_async _fake` to enable custom gamemode  
-5. Read the pop-up menu to learn more about the config  
-
 If you want to adjust the config, edit `_fake.cfg`  
 
 
