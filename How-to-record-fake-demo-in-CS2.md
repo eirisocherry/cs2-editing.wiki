@@ -142,6 +142,15 @@ Use https://wiki.cs.money to quickly visually overview all existing skins in the
 <br>
 </details>
 
+<details>
+<summary> >>> Bot Controller </summary>
+<br>
+
+https://github.com/XBribo/CS2-Bot-Controller  
+
+<br>
+</details>
+
 <br>
 </details>
 
